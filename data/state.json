@@ -242,6 +242,54 @@
     "weitere_quellen": []
    }
   },
+  "basic-puffer-coat-feather-gray": {
+   "mazine.de|https://mazine.de/products/263314005634?pr_prod_strat=e5_desc&pr_rec_id=f8c3b8b37&pr_rec_pid=11871064064268&pr_ref_pid=11871063769356&pr_request_id=cf1ae56c-7954-4616-90d2-31f77e703a4a-1795896427&pr_seq=uniform&_su_rec=megjiCj9AYaNiGCIA6e3u7uuZTiaTtt5jb6JCZkcnagX9Wpkds8rcyi6Nx6faTGypupaLmpbAFEPwKcqSjWaxlby5i0Ie2jV13otJxdhzx32BClTJkiDLVMPJ6VEXvNJ5IFup6SlonLbbv6sJnZFf0QW6uyBr5O6br4523eHWFNxhDilqJMcfMYu1N20QW_ezXre5djR67mmxMrJlgcITuaIZZ81eooe59jtkpqKRTMB4bulr1tKFfjj2ov6FfS_O4kP_SGEt7usxnPaaRbvqKDcHzE-6TeZ5qXqr76MXokDfrvGnqyY8lEvHi2KZSCMnKa5bgH0H2ut-Nr3Jka9&_su_rec_id=3f4e2982-77ac-49d4-af0b-da681c871e0b-1795897090": {
+    "abzuege": [],
+    "ean": "4255602413291",
+    "first_seen": "2026-11-28T21:20:40+01:00",
+    "hints": [
+     "Versand unbekannt"
+    ],
+    "last_seen": "2026-11-28T21:20:40+01:00",
+    "leasing": {},
+    "price": 159.9,
+    "product_id": "basic-puffer-coat-feather-gray",
+    "shipping": null,
+    "shop": "mazine.de",
+    "source": "shop",
+    "status": "ok",
+    "status_reason": "",
+    "title": "Basic Puffer Coat feather gray",
+    "url": "https://mazine.de/products/263314005634?pr_prod_strat=e5_desc&pr_rec_id=f8c3b8b37&pr_rec_pid=11871064064268&pr_ref_pid=11871063769356&pr_request_id=cf1ae56c-7954-4616-90d2-31f77e703a4a-1795896427&pr_seq=uniform&_su_rec=megjiCj9AYaNiGCIA6e3u7uuZTiaTtt5jb6JCZkcnagX9Wpkds8rcyi6Nx6faTGypupaLmpbAFEPwKcqSjWaxlby5i0Ie2jV13otJxdhzx32BClTJkiDLVMPJ6VEXvNJ5IFup6SlonLbbv6sJnZFf0QW6uyBr5O6br4523eHWFNxhDilqJMcfMYu1N20QW_ezXre5djR67mmxMrJlgcITuaIZZ81eooe59jtkpqKRTMB4bulr1tKFfjj2ov6FfS_O4kP_SGEt7usxnPaaRbvqKDcHzE-6TeZ5qXqr76MXokDfrvGnqyY8lEvHi2KZSCMnKa5bgH0H2ut-Nr3Jka9&_su_rec_id=3f4e2982-77ac-49d4-af0b-da681c871e0b-1795897090",
+    "vergleichspreis": 159.9,
+    "vertrauen": [],
+    "weitere_quellen": []
+   }
+  },
+  "basic-puffer-coat-light-bottle": {
+   "mazine.de|https://mazine.de/products/263314005639": {
+    "abzuege": [],
+    "ean": "4255602413598",
+    "first_seen": "2026-11-28T21:20:40+01:00",
+    "hints": [
+     "Versand unbekannt"
+    ],
+    "last_seen": "2026-11-28T21:20:40+01:00",
+    "leasing": {},
+    "price": 159.9,
+    "product_id": "basic-puffer-coat-light-bottle",
+    "shipping": null,
+    "shop": "mazine.de",
+    "source": "shop",
+    "status": "ok",
+    "status_reason": "",
+    "title": "Basic Puffer Coat light bottle",
+    "url": "https://mazine.de/products/263314005639",
+    "vergleichspreis": 159.9,
+    "vertrauen": [],
+    "weitere_quellen": []
+   }
+  },
   "drucker-allgemein": {
    "alza|https://www.mydealz.de/deals/canon-pixma-g3430-multifunktionsdrucker-mit-tanks-2880515": {
     "abzuege": [],
@@ -658,7 +706,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-28T21:17:38+01:00",
+    "last_seen": "2026-11-28T21:20:40+01:00",
     "leasing": {},
     "price": 899.1,
     "product_id": "e-bike",
@@ -667,7 +715,7 @@
     "source": "mydealz",
     "status": "ok",
     "status_reason": "",
-    "title": "125° - ENGWE P20 – 250W Leiser Motor mit Drehmomentsensor Klapp-E-Bike",
+    "title": "133° - ENGWE P20 – 250W Leiser Motor mit Drehmomentsensor Klapp-E-Bike",
     "url": "https://www.mydealz.de/deals/engwe-p20-250w-leiser-motor-mit-drehmomentsensor-klapp-e-bike-2884921",
     "vergleichspreis": 899.1,
     "vertrauen": [],
@@ -726,7 +774,7 @@
      "Gutschein/Code nötig",
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-28T21:17:38+01:00",
+    "last_seen": "2026-11-28T21:20:40+01:00",
     "leasing": {},
     "price": 549.0,
     "product_id": "e-bike",
@@ -772,7 +820,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-28T21:17:38+01:00",
+    "last_seen": "2026-11-28T21:20:40+01:00",
     "leasing": {},
     "price": 184.9,
     "product_id": "epson-et-2922",
@@ -795,7 +843,7 @@
      "evtl. nur per App",
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-28T21:17:38+01:00",
+    "last_seen": "2026-11-28T21:20:40+01:00",
     "leasing": {},
     "price": 174.99,
     "product_id": "epson-et-2922",
@@ -817,7 +865,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-28T21:17:38+01:00",
+    "last_seen": "2026-11-28T21:20:40+01:00",
     "leasing": {},
     "price": 199.9,
     "product_id": "epson-et-2922",
@@ -843,7 +891,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-28T21:17:38+01:00",
+    "last_seen": "2026-11-28T21:20:40+01:00",
     "leasing": {},
     "price": 78.55,
     "product_id": "lenovo-l24-4e",
@@ -893,7 +941,7 @@
      "nur für Neukunden",
      "Preis evtl. inkl. Cashback/Payback"
     ],
-    "last_seen": "2026-11-28T21:17:38+01:00",
+    "last_seen": "2026-11-28T21:20:40+01:00",
     "leasing": {},
     "price": 184.0,
     "product_id": "makita-dhp490rfx3",
@@ -965,7 +1013,7 @@
      "Marketplace-Händler",
      "bitte prüfen: VESA"
     ],
-    "last_seen": "2026-11-28T21:17:38+01:00",
+    "last_seen": "2026-11-28T21:20:40+01:00",
     "leasing": {},
     "price": 85.89,
     "product_id": "monitor-24-allgemein",
@@ -1235,7 +1283,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-28T21:17:38+01:00",
+    "last_seen": "2026-11-28T21:20:40+01:00",
     "leasing": {},
     "price": 139.99,
     "product_id": "ninja-max-6-in-1-dual-zone-heissluftfrit",
@@ -2217,7 +2265,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-28T21:17:38+01:00",
+    "last_seen": "2026-11-28T21:20:40+01:00",
     "leasing": {},
     "price": 44.95,
     "product_id": "wandhalterung-c27f396",
@@ -2242,7 +2290,7 @@
      "Versand unbekannt",
      "bitte prüfen: schwenkbar"
     ],
-    "last_seen": "2026-11-28T21:17:38+01:00",
+    "last_seen": "2026-11-28T21:20:40+01:00",
     "leasing": {},
     "price": 12.0,
     "product_id": "wandhalterung-c27f396",
@@ -2264,7 +2312,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-28T21:17:38+01:00",
+    "last_seen": "2026-11-28T21:20:40+01:00",
     "leasing": {},
     "price": 9.99,
     "product_id": "wandhalterung-c27f396",
@@ -2287,7 +2335,7 @@
      "Versand unbekannt",
      "bitte prüfen: schwenkbar"
     ],
-    "last_seen": "2026-11-28T21:17:38+01:00",
+    "last_seen": "2026-11-28T21:20:40+01:00",
     "leasing": {},
     "price": 35.99,
     "product_id": "wandhalterung-c27f396",
@@ -2310,22 +2358,22 @@
  "bot_name": "MJK_Dealradar_bot",
  "cache": {
   "blogs": {
-   "dealdoktor": "2026-11-28T21:17:38+01:00",
-   "mein-deal": "2026-11-28T21:17:38+01:00",
-   "mytopdeals": "2026-11-28T21:17:38+01:00"
+   "dealdoktor": "2026-11-28T21:20:40+01:00",
+   "mein-deal": "2026-11-28T21:20:40+01:00",
+   "mytopdeals": "2026-11-28T21:20:40+01:00"
   },
   "gutscheine": [],
   "hersteller": {
    "Cosori": {
     "seiten": 34,
-    "signatur": "05ce753a701f",
-    "stand": "2026-11-28T16:17:39+01:00",
+    "signatur": "5c0e36442f8d",
+    "stand": "2026-11-28T21:20:40+01:00",
     "treffer": {}
    },
    "Tefal": {
     "seiten": 1942,
-    "signatur": "05ce753a701f",
-    "stand": "2026-11-28T16:17:39+01:00",
+    "signatur": "5c0e36442f8d",
+    "stand": "2026-11-28T21:20:40+01:00",
     "treffer": {}
    }
   },
@@ -2394,78 +2442,78 @@
    "amazon|12.00"
   ]
  },
- "letzter_lauf": "2026-11-28T21:17:38+01:00",
+ "letzter_lauf": "2026-11-28T21:20:40+01:00",
  "quellen": {
   "dealdoktor": {
    "anzahl": 0,
-   "dauer_s": 4.4,
+   "dauer_s": 4.7,
    "meldung": "10 Beiträge (1 Feed-Seite)",
    "status": "ok",
-   "zeit": "2026-11-28T21:17:38+01:00"
+   "zeit": "2026-11-28T21:20:40+01:00"
   },
   "ebay": {
    "dauer_s": 0.0,
    "meldung": "deaktiviert – keine eBay-API-Schlüssel hinterlegt",
    "status": "deaktiviert",
-   "zeit": "2026-11-28T21:17:38+01:00"
+   "zeit": "2026-11-28T21:20:40+01:00"
   },
   "hersteller": {
    "anzahl": 0,
-   "dauer_s": 0.0,
+   "dauer_s": 11.4,
    "meldung": "Tefal: 1942 Seiten, 0 passende Produkte, 0 gelesen; Cosori: 34 Seiten, 0 passende Produkte, 0 gelesen",
    "status": "ok",
-   "zeit": "2026-11-28T21:17:38+01:00"
+   "zeit": "2026-11-28T21:20:40+01:00"
   },
   "leasingmarkt": {
    "anzahl": 28,
    "dauer_s": 70.8,
-   "meldung": "18 Seiten, 0 Detailseiten geladen; 266 Angebote geprüft, 28 elektrisch",
+   "meldung": "nur alle 110 Min. abgefragt – Stand 21:17 Uhr",
    "status": "ok",
    "zeit": "2026-11-28T21:17:38+01:00"
   },
   "mein-deal": {
    "anzahl": 0,
-   "dauer_s": 4.3,
+   "dauer_s": 5.0,
    "meldung": "16 Beiträge (1 Feed-Seite)",
    "status": "ok",
-   "zeit": "2026-11-28T21:17:38+01:00"
+   "zeit": "2026-11-28T21:20:40+01:00"
   },
   "mydealz": {
    "anzahl": 10,
-   "dauer_s": 57.1,
+   "dauer_s": 58.6,
    "meldung": "17/17 Feeds gelesen",
    "status": "ok",
-   "zeit": "2026-11-28T21:17:38+01:00"
+   "zeit": "2026-11-28T21:20:40+01:00"
   },
   "mytopdeals": {
    "anzahl": 0,
-   "dauer_s": 3.8,
+   "dauer_s": 3.7,
    "meldung": "10 Beiträge (1 Feed-Seite)",
    "status": "ok",
-   "zeit": "2026-11-28T21:17:38+01:00"
+   "zeit": "2026-11-28T21:20:40+01:00"
   },
   "postfach": {
    "anzahl": 0,
-   "dauer_s": 3.3,
+   "dauer_s": 0.7,
    "meldung": "15 Mails, 0 Preisalarme mit Treffer, 0 Gutscheine; übersprungen: 6 Bestätigung, 5 Newsletter",
    "status": "ok",
-   "zeit": "2026-11-28T21:17:38+01:00"
+   "zeit": "2026-11-28T21:20:40+01:00"
   },
   "schnaeppchenfuchs": {
    "meldung": "in config.yaml ausgeschaltet",
    "status": "deaktiviert"
   },
   "shop": {
-   "anzahl": 3,
-   "dauer_s": 12.5,
-   "meldung": "3/3 Shop-Seiten gelesen",
+   "anzahl": 5,
+   "dauer_s": 21.9,
+   "meldung": "5/5 Shop-Seiten gelesen",
    "status": "ok",
-   "zeit": "2026-11-28T21:17:38+01:00"
+   "zeit": "2026-11-28T21:20:40+01:00"
   },
   "sparneuwagen": {
    "anzahl": 0,
    "dauer_s": 4.3,
-   "meldung": "25 Artikel im Feed",
+   "meldung": "nur alle 110 Min. abgefragt – Stand 21:17 Uhr",
    "status": "ok",
    "zeit": "2026-11-28T21:17:38+01:00"
   }
@@ -2484,7 +2532,7 @@
     "hitze": null,
     "kategorie": "airfryer",
     "kategorie_name": "Airfryer",
-    "last_seen": "2026-11-28T21:17:38+01:00",
+    "last_seen": "2026-11-28T21:20:40+01:00",
     "leasing": {},
     "price": 59.99,
     "product_id": "knaller:airfryer",
@@ -2511,7 +2559,7 @@
     "hitze": null,
     "kategorie": "wasserkocher",
     "kategorie_name": "Wasserkocher",
-    "last_seen": "2026-11-28T21:17:38+01:00",
+    "last_seen": "2026-11-28T21:20:40+01:00",
     "leasing": {},
     "price": 24.99,
     "product_id": "knaller:wasserkocher",
@@ -2567,7 +2615,7 @@
     "hitze": null,
     "kategorie": "airfryer",
     "kategorie_name": "Airfryer",
-    "last_seen": "2026-11-28T21:17:38+01:00",
+    "last_seen": "2026-11-28T21:20:40+01:00",
     "leasing": {},
     "price": 34.99,
     "product_id": "knaller:airfryer",
@@ -2625,7 +2673,7 @@
     "hitze": null,
     "kategorie": "schlagbohrset",
     "kategorie_name": "Akku-Schlagbohrschrauber-Set",
-    "last_seen": "2026-11-28T21:17:38+01:00",
+    "last_seen": "2026-11-28T21:20:40+01:00",
     "leasing": {},
     "price": 122.5,
     "product_id": "knaller:schlagbohrset",
@@ -2652,7 +2700,7 @@
     "hitze": null,
     "kategorie": "monitor",
     "kategorie_name": "Computer-Monitor",
-    "last_seen": "2026-11-28T21:17:38+01:00",
+    "last_seen": "2026-11-28T21:20:40+01:00",
     "leasing": {},
     "price": 99.0,
     "product_id": "knaller:monitor",
@@ -2684,7 +2732,7 @@
     "hitze": null,
     "kategorie": "monitor",
     "kategorie_name": "Computer-Monitor",
-    "last_seen": "2026-11-28T21:17:38+01:00",
+    "last_seen": "2026-11-28T21:20:40+01:00",
     "leasing": {},
     "price": 154.99,
     "product_id": "knaller:monitor",
@@ -2738,7 +2786,7 @@
     "hitze": null,
     "kategorie": "airfryer",
     "kategorie_name": "Airfryer",
-    "last_seen": "2026-11-28T21:17:38+01:00",
+    "last_seen": "2026-11-28T21:20:40+01:00",
     "leasing": {},
     "price": 33.0,
     "product_id": "knaller:airfryer",
@@ -2824,6 +2872,50 @@
    "weitere_quellen": [
     "mein-deal"
    ]
+  },
+  "basic-puffer-coat-feather-gray": {
+   "abzuege": [],
+   "ean": "4255602413291",
+   "first_seen": "2026-11-28T21:20:40+01:00",
+   "hints": [
+    "Versand unbekannt"
+   ],
+   "last_seen": "2026-11-28T21:20:40+01:00",
+   "leasing": {},
+   "price": 159.9,
+   "product_id": "basic-puffer-coat-feather-gray",
+   "shipping": null,
+   "shop": "mazine.de",
+   "source": "shop",
+   "status": "ok",
+   "status_reason": "",
+   "title": "Basic Puffer Coat feather gray",
+   "url": "https://mazine.de/products/263314005634?pr_prod_strat=e5_desc&pr_rec_id=f8c3b8b37&pr_rec_pid=11871064064268&pr_ref_pid=11871063769356&pr_request_id=cf1ae56c-7954-4616-90d2-31f77e703a4a-1795896427&pr_seq=uniform&_su_rec=megjiCj9AYaNiGCIA6e3u7uuZTiaTtt5jb6JCZkcnagX9Wpkds8rcyi6Nx6faTGypupaLmpbAFEPwKcqSjWaxlby5i0Ie2jV13otJxdhzx32BClTJkiDLVMPJ6VEXvNJ5IFup6SlonLbbv6sJnZFf0QW6uyBr5O6br4523eHWFNxhDilqJMcfMYu1N20QW_ezXre5djR67mmxMrJlgcITuaIZZ81eooe59jtkpqKRTMB4bulr1tKFfjj2ov6FfS_O4kP_SGEt7usxnPaaRbvqKDcHzE-6TeZ5qXqr76MXokDfrvGnqyY8lEvHi2KZSCMnKa5bgH0H2ut-Nr3Jka9&_su_rec_id=3f4e2982-77ac-49d4-af0b-da681c871e0b-1795897090",
+   "vergleichspreis": 159.9,
+   "vertrauen": [],
+   "weitere_quellen": []
+  },
+  "basic-puffer-coat-light-bottle": {
+   "abzuege": [],
+   "ean": "4255602413598",
+   "first_seen": "2026-11-28T21:20:40+01:00",
+   "hints": [
+    "Versand unbekannt"
+   ],
+   "last_seen": "2026-11-28T21:20:40+01:00",
+   "leasing": {},
+   "price": 159.9,
+   "product_id": "basic-puffer-coat-light-bottle",
+   "shipping": null,
+   "shop": "mazine.de",
+   "source": "shop",
+   "status": "ok",
+   "status_reason": "",
+   "title": "Basic Puffer Coat light bottle",
+   "url": "https://mazine.de/products/263314005639",
+   "vergleichspreis": 159.9,
+   "vertrauen": [],
+   "weitere_quellen": []
   },
   "drucker-allgemein": {
    "first_seen": "2026-11-24T12:32:33+01:00",
