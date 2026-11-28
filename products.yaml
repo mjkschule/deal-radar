@@ -162,3 +162,12 @@
   zielpreis: 143
   ean: "4255602413598"
   shop_urls: ["https://mazine.de/products/263314005639"]
+
+# per Telegram-Link hinzugefügt (mazine.de)
+- id: basic-puffer-coat-feather-gray
+  name: "Basic Puffer Coat feather gray"
+  kategorie: sonstiges
+  suchbegriffe: ["Basic Puffer Coat feather"]
+  zielpreis: 143
+  ean: "4255602413291"
+  shop_urls: ["https://mazine.de/products/263314005634?pr_prod_strat=e5_desc&pr_rec_id=f8c3b8b37&pr_rec_pid=11871064064268&pr_ref_pid=11871063769356&pr_request_id=cf1ae56c-7954-4616-90d2-31f77e703a4a-1795896427&pr_seq=uniform&_su_rec=megjiCj9AYaNiGCIA6e3u7uuZTiaTtt5jb6JCZkcnagX9Wpkds8rcyi6Nx6faTGypupaLmpbAFEPwKcqSjWaxlby5i0Ie2jV13otJxdhzx32BClTJkiDLVMPJ6VEXvNJ5IFup6SlonLbbv6sJnZFf0QW6uyBr5O6br4523eHWFNxhDilqJMcfMYu1N20QW_ezXre5djR67mmxMrJlgcITuaIZZ81eooe59jtkpqKRTMB4bulr1tKFfjj2ov6FfS_O4kP_SGEt7usxnPaaRbvqKDcHzE-6TeZ5qXqr76MXokDfrvGnqyY8lEvHi2KZSCMnKa5bgH0H2ut-Nr3Jka9&_su_rec_id=3f4e2982-77ac-49d4-af0b-da681c871e0b-1795897090"]
