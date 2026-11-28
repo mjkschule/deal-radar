@@ -153,3 +153,12 @@
   kategorie: sonstiges
   suchbegriffe: ["Farbdrucker"]
   zielpreis: 90
+
+# per Telegram-Link hinzugefügt (mazine.de)
+- id: basic-puffer-coat-light-bottle
+  name: "Basic Puffer Coat light bottle"
+  kategorie: sonstiges
+  suchbegriffe: ["Basic Puffer Coat light"]
+  zielpreis: 143
+  ean: "4255602413598"
+  shop_urls: ["https://mazine.de/products/263314005639"]
