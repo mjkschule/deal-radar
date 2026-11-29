@@ -1,7 +1,7 @@
 {
  "enddatum": "2026-11-30T23:59+01:00",
  "gutscheine": [],
- "letzter_lauf": "2026-11-29T21:17:40+01:00",
+ "letzter_lauf": "2026-11-29T21:47:43+01:00",
  "produkte": {
   "akku-schlagbohrschrauber": {
    "aktiv": true,
@@ -55,7 +55,7 @@
    ],
    "bester": {
     "effektivpreis": 159.9,
-    "gesehen": "2026-11-29T21:17:40+01:00",
+    "gesehen": "2026-11-29T21:47:43+01:00",
     "hinweise": [
      "Versand unbekannt"
     ],
@@ -93,7 +93,7 @@
    ],
    "bester": {
     "effektivpreis": 159.9,
-    "gesehen": "2026-11-29T21:17:40+01:00",
+    "gesehen": "2026-11-29T21:47:43+01:00",
     "hinweise": [
      "Versand unbekannt"
     ],
@@ -150,13 +150,6 @@
      "url": "https://www.mydealz.de/deals/engwe-p20-250w-leiser-motor-mit-drehmomentsensor-klapp-e-bike-2884921"
     },
     {
-     "h": "f1bab60364",
-     "preis": 1099.0,
-     "shop": "Amazon",
-     "titel": "🚲 Fischer Cita E-Bike mit entnehmbarem Akku für 1.099€ (statt 1.234€) – nur 50cm Rahmenhöhe",
-     "url": "https://www.mein-deal.com/fischer-cita-e-bike/"
-    },
-    {
      "h": "90192f6069",
      "preis": 1169.59,
      "shop": "Bike-Discount",
@@ -176,6 +169,13 @@
      "shop": "Fischer E-Bikes",
      "titel": "Fischer E-Bike Viator 6.8i Ultimate",
      "url": "https://www.mydealz.de/deals/fischer-e-bike-2884724"
+    },
+    {
+     "h": "82dc69556e",
+     "preis": 1529.15,
+     "shop": "Fischer E-Bikes",
+     "titel": "131° - Fischer E-Bike MTB Montis 8.0i Ultimate",
+     "url": "https://www.mydealz.de/deals/fischer-e-bike-mtb-montis-80i-ultimate-2882558"
     }
    ],
    "bester": {
@@ -223,7 +223,7 @@
    ],
    "bester": {
     "effektivpreis": 174.99,
-    "gesehen": "2026-11-29T21:17:40+01:00",
+    "gesehen": "2026-11-29T21:47:43+01:00",
     "hinweise": [
      "evtl. nur per App",
      "Versand unbekannt"
@@ -277,7 +277,7 @@
    ],
    "bester": {
     "effektivpreis": 78.55,
-    "gesehen": "2026-11-29T21:17:40+01:00",
+    "gesehen": "2026-11-29T21:47:43+01:00",
     "hinweise": [
      "Versand unbekannt"
     ],
@@ -319,38 +319,12 @@
   "monitor-24-allgemein": {
    "aktiv": true,
    "alternativen": [],
-   "angebote": [
-    {
-     "h": "fbc8fbe278",
-     "preis": 85.89,
-     "shop": "Geizhals",
-     "titel": "MSI PRO MP245PGDE E14 Office-Monitor: 24 Zoll, Full HD, IPS, 144 Hz, DisplayPort, HDMI, VGA, höhenve",
-     "url": "https://www.mydealz.de/deals/msi-pro-mp245pgde-e14-office-monitor-24-zoll-full-hd-ips-144-hz-displayport-hdmi-vga-hohenverstellbar-pivot-2883590"
-    }
-   ],
-   "bester": {
-    "effektivpreis": 85.89,
-    "gesehen": "2026-11-29T21:17:40+01:00",
-    "hinweise": [
-     "Marketplace-Händler",
-     "bitte prüfen: VESA"
-    ],
-    "preis": 85.89,
-    "quelle": "mydealz",
-    "rate": null,
-    "rechenweg": "",
-    "shop": "Geizhals",
-    "titel": "MSI PRO MP245PGDE E14 Office-Monitor: 24 Zoll, Full HD, IPS, 144 Hz, DisplayPort, HDMI, VGA, höhenverstellbar, Pivot",
-    "url": "https://www.mydealz.de/deals/msi-pro-mp245pgde-e14-office-monitor-24-zoll-full-hd-ips-144-hz-displayport-hdmi-vga-hohenverstellbar-pivot-2883590",
-    "versand": 0.0,
-    "vertrauen": [
-     "Marketplace-Händler – Verkäufer prüfen"
-    ]
-   },
+   "angebote": [],
+   "bester": null,
    "kategorie": "monitor",
-   "kaufen_oder_warten": "⏳ Eher warten: Cyber Monday (30.11.) bringt oft noch einmal Deals",
+   "kaufen_oder_warten": "",
    "name": "Monitor 24 Zoll mit VESA (Full HD, mind. 75 Hz)",
-   "score": 0,
+   "score": null,
    "tiefstpreis": 65.99,
    "tiefstpreis_shop": "notebooksbilliger",
    "typ": "produkt",
@@ -503,7 +477,7 @@
    ],
    "bester": {
     "effektivpreis": 35.99,
-    "gesehen": "2026-11-29T21:17:40+01:00",
+    "gesehen": "2026-11-29T21:47:43+01:00",
     "hinweise": [
      "Versand unbekannt",
      "bitte prüfen: schwenkbar"
@@ -532,58 +506,58 @@
  "quellen": {
   "dealdoktor": {
    "anzahl": 0,
-   "dauer_s": 5.1,
+   "dauer_s": 4.5,
    "meldung": "10 Beiträge (1 Feed-Seite)",
    "status": "ok",
-   "zeit": "2026-11-29T21:17:40+01:00"
+   "zeit": "2026-11-29T21:47:43+01:00"
   },
   "ebay": {
    "dauer_s": 0.0,
    "meldung": "deaktiviert – keine eBay-API-Schlüssel hinterlegt",
    "status": "deaktiviert",
-   "zeit": "2026-11-29T21:17:40+01:00"
+   "zeit": "2026-11-29T21:47:43+01:00"
   },
   "hersteller": {
    "anzahl": 0,
-   "dauer_s": 0.0,
+   "dauer_s": 10.6,
    "meldung": "Tefal: 1942 Seiten, 0 passende Produkte, 0 gelesen; Cosori: 34 Seiten, 0 passende Produkte, 0 gelesen",
    "status": "ok",
-   "zeit": "2026-11-29T21:17:40+01:00"
+   "zeit": "2026-11-29T21:47:43+01:00"
   },
   "leasingmarkt": {
    "anzahl": 29,
    "dauer_s": 81.4,
-   "meldung": "19 Seiten, 0 Detailseiten geladen; 271 Angebote geprüft, 29 elektrisch",
+   "meldung": "nur alle 110 Min. abgefragt – Stand 21:17 Uhr",
    "status": "ok",
    "zeit": "2026-11-29T21:17:40+01:00"
   },
   "mein-deal": {
    "anzahl": 0,
-   "dauer_s": 5.2,
+   "dauer_s": 4.2,
    "meldung": "16 Beiträge (1 Feed-Seite)",
    "status": "ok",
-   "zeit": "2026-11-29T21:17:40+01:00"
+   "zeit": "2026-11-29T21:47:43+01:00"
   },
   "mydealz": {
    "anzahl": 8,
-   "dauer_s": 59.0,
+   "dauer_s": 56.5,
    "meldung": "17/17 Feeds gelesen",
    "status": "ok",
-   "zeit": "2026-11-29T21:17:40+01:00"
+   "zeit": "2026-11-29T21:47:43+01:00"
   },
   "mytopdeals": {
    "anzahl": 0,
-   "dauer_s": 3.6,
+   "dauer_s": 3.5,
    "meldung": "10 Beiträge (1 Feed-Seite)",
    "status": "ok",
-   "zeit": "2026-11-29T21:17:40+01:00"
+   "zeit": "2026-11-29T21:47:43+01:00"
   },
   "postfach": {
    "anzahl": 0,
-   "dauer_s": 1.6,
+   "dauer_s": 3.8,
    "meldung": "15 Mails, 0 Preisalarme mit Treffer, 0 Gutscheine; übersprungen: 6 Bestätigung, 5 Newsletter",
    "status": "ok",
-   "zeit": "2026-11-29T21:17:40+01:00"
+   "zeit": "2026-11-29T21:47:43+01:00"
   },
   "schnaeppchenfuchs": {
    "meldung": "in config.yaml ausgeschaltet",
@@ -591,15 +565,15 @@
   },
   "shop": {
    "anzahl": 5,
-   "dauer_s": 23.3,
+   "dauer_s": 20.9,
    "meldung": "5/5 Shop-Seiten gelesen",
    "status": "ok",
-   "zeit": "2026-11-29T21:17:40+01:00"
+   "zeit": "2026-11-29T21:47:43+01:00"
   },
   "sparneuwagen": {
    "anzahl": 0,
    "dauer_s": 4.8,
-   "meldung": "25 Artikel im Feed",
+   "meldung": "nur alle 110 Min. abgefragt – Stand 21:17 Uhr",
    "status": "ok",
    "zeit": "2026-11-29T21:17:40+01:00"
   }
@@ -706,7 +680,7 @@
   }
  ],
  "ruhezeit_beim_lauf": false,
- "stand": "2026-11-29T21:17:40+01:00",
+ "stand": "2026-11-29T21:47:43+01:00",
  "version": 1,
  "warteschlange": [
   {
