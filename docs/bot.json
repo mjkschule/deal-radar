@@ -1,19 +1,12 @@
 {
  "enddatum": "2026-11-30T23:59+01:00",
  "gutscheine": [],
- "letzter_lauf": "2026-11-29T16:17:39+01:00",
+ "letzter_lauf": "2026-11-29T16:47:39+01:00",
  "produkte": {
   "akku-schlagbohrschrauber": {
    "aktiv": true,
    "alternativen": [],
    "angebote": [
-    {
-     "h": "271d2ab8d3",
-     "preis": 80.99,
-     "shop": "Lidl",
-     "titel": "1452° - [Lidl] Parkside Performance 20V Akku-Schlagbohrschrauber-Set »PSBSAP 20-Li D4« | 2 Akkus + L",
-     "url": "https://www.mydealz.de/deals/lidl-ab-1611-parkside-performance-20v-akku-schlagbohrschrauber-set-psbsap-20-li-d4-2-akkus-ladegerat-alu-koffer-98-tlg-zubehor-2866708"
-    },
     {
      "h": "53c7da0eb4",
      "preis": 161.86,
@@ -23,19 +16,18 @@
     }
    ],
    "bester": {
-    "effektivpreis": 80.99,
-    "gesehen": "2026-11-27T16:47:38+01:00",
+    "effektivpreis": 161.86,
+    "gesehen": "2026-11-28T11:17:50+01:00",
     "hinweise": [
-     "Gutschein/Code nötig",
      "Versand unbekannt"
     ],
-    "preis": 80.99,
+    "preis": 161.86,
     "quelle": "mydealz",
     "rate": null,
     "rechenweg": "",
-    "shop": "Lidl",
-    "titel": "1452° - [Lidl] Parkside Performance 20V Akku-Schlagbohrschrauber-Set »PSBSAP 20-Li D4« | 2 Akkus + Ladegerät + Alu-Koffer + 98-tlg. Zubehör",
-    "url": "https://www.mydealz.de/deals/lidl-ab-1611-parkside-performance-20v-akku-schlagbohrschrauber-set-psbsap-20-li-d4-2-akkus-ladegerat-alu-koffer-98-tlg-zubehor-2866708",
+    "shop": "B&amp;G Maschinenprofi.de",
+    "titel": "111° - BOSCH EXPERT Akku-Schlagbohrschrauber EXSB18V-90 Solo",
+    "url": "https://www.mydealz.de/deals/bosch-expert-akku-schlagbohrschrauber-exsb18v-90-2883224",
     "versand": null,
     "vertrauen": []
    },
@@ -63,7 +55,7 @@
    ],
    "bester": {
     "effektivpreis": 159.9,
-    "gesehen": "2026-11-29T16:17:39+01:00",
+    "gesehen": "2026-11-29T16:47:39+01:00",
     "hinweise": [
      "Versand unbekannt"
     ],
@@ -101,7 +93,7 @@
    ],
    "bester": {
     "effektivpreis": 159.9,
-    "gesehen": "2026-11-29T16:17:39+01:00",
+    "gesehen": "2026-11-29T16:47:39+01:00",
     "hinweise": [
      "Versand unbekannt"
     ],
@@ -231,7 +223,7 @@
    ],
    "bester": {
     "effektivpreis": 174.99,
-    "gesehen": "2026-11-29T16:17:39+01:00",
+    "gesehen": "2026-11-29T16:47:39+01:00",
     "hinweise": [
      "evtl. nur per App",
      "Versand unbekannt"
@@ -285,7 +277,7 @@
    ],
    "bester": {
     "effektivpreis": 78.55,
-    "gesehen": "2026-11-29T16:17:39+01:00",
+    "gesehen": "2026-11-29T16:47:39+01:00",
     "hinweise": [
      "Versand unbekannt"
     ],
@@ -338,7 +330,7 @@
    ],
    "bester": {
     "effektivpreis": 85.89,
-    "gesehen": "2026-11-29T16:17:39+01:00",
+    "gesehen": "2026-11-29T16:47:39+01:00",
     "hinweise": [
      "Marketplace-Händler",
      "bitte prüfen: VESA"
@@ -382,13 +374,6 @@
      "shop": "sharkninja.de",
      "titel": "Ninja MAX 6-in-1 Dual Zone Heißluftfritteuse 9,5 L",
      "url": "https://www.sharkninja.de/ninja-max-6-in-1-dual-zone-heissluftfritteuse-95-l/DZ400EUCYD.html?dwvar_DZ400EUCYD_color=434D61"
-    },
-    {
-     "h": "afa84e9516",
-     "preis": 211.99,
-     "shop": "AliExpress",
-     "titel": "295° - U'King Akku LED Par Set (4 Stück) - 6x 18W RGBWA+UV 6-in-1, WiFi-App, DMX, IR-Fernbedienung, ",
-     "url": "https://www.mydealz.de/deals/uking-akku-led-par-set-4-stuck-6x-18w-rgbwauv-6-in-1-wifi-app-dmx-ir-fernbedienung-akkubetrieb-inkl-tasche-2863541"
     }
    ],
    "bester": {
@@ -518,7 +503,7 @@
    ],
    "bester": {
     "effektivpreis": 35.99,
-    "gesehen": "2026-11-29T16:17:39+01:00",
+    "gesehen": "2026-11-29T16:47:39+01:00",
     "hinweise": [
      "Versand unbekannt",
      "bitte prüfen: schwenkbar"
@@ -547,23 +532,23 @@
  "quellen": {
   "dealdoktor": {
    "anzahl": 0,
-   "dauer_s": 5.2,
+   "dauer_s": 4.1,
    "meldung": "10 Beiträge (1 Feed-Seite)",
    "status": "ok",
-   "zeit": "2026-11-29T16:17:39+01:00"
+   "zeit": "2026-11-29T16:47:39+01:00"
   },
   "ebay": {
    "dauer_s": 0.0,
    "meldung": "deaktiviert – keine eBay-API-Schlüssel hinterlegt",
    "status": "deaktiviert",
-   "zeit": "2026-11-29T16:17:39+01:00"
+   "zeit": "2026-11-29T16:47:39+01:00"
   },
   "hersteller": {
    "anzahl": 0,
    "dauer_s": 0.0,
    "meldung": "Tefal: 1942 Seiten, 0 passende Produkte, 0 gelesen; Cosori: 34 Seiten, 0 passende Produkte, 0 gelesen",
    "status": "ok",
-   "zeit": "2026-11-29T16:17:39+01:00"
+   "zeit": "2026-11-29T16:47:39+01:00"
   },
   "leasingmarkt": {
    "anzahl": 29,
@@ -574,31 +559,31 @@
   },
   "mein-deal": {
    "anzahl": 0,
-   "dauer_s": 8.7,
-   "meldung": "32 Beiträge (2 Feed-Seiten)",
+   "dauer_s": 13.1,
+   "meldung": "48 Beiträge (3 Feed-Seiten)",
    "status": "ok",
-   "zeit": "2026-11-29T16:17:39+01:00"
+   "zeit": "2026-11-29T16:47:39+01:00"
   },
   "mydealz": {
    "anzahl": 9,
-   "dauer_s": 58.3,
+   "dauer_s": 57.8,
    "meldung": "17/17 Feeds gelesen",
    "status": "ok",
-   "zeit": "2026-11-29T16:17:39+01:00"
+   "zeit": "2026-11-29T16:47:39+01:00"
   },
   "mytopdeals": {
    "anzahl": 0,
    "dauer_s": 3.7,
    "meldung": "10 Beiträge (1 Feed-Seite)",
    "status": "ok",
-   "zeit": "2026-11-29T16:17:39+01:00"
+   "zeit": "2026-11-29T16:47:39+01:00"
   },
   "postfach": {
    "anzahl": 0,
-   "dauer_s": 6.1,
+   "dauer_s": 2.4,
    "meldung": "15 Mails, 0 Preisalarme mit Treffer, 0 Gutscheine; übersprungen: 6 Bestätigung, 5 Newsletter",
    "status": "ok",
-   "zeit": "2026-11-29T16:17:39+01:00"
+   "zeit": "2026-11-29T16:47:39+01:00"
   },
   "schnaeppchenfuchs": {
    "meldung": "in config.yaml ausgeschaltet",
@@ -606,10 +591,10 @@
   },
   "shop": {
    "anzahl": 5,
-   "dauer_s": 21.9,
+   "dauer_s": 22.4,
    "meldung": "5/5 Shop-Seiten gelesen",
    "status": "ok",
-   "zeit": "2026-11-29T16:17:39+01:00"
+   "zeit": "2026-11-29T16:47:39+01:00"
   },
   "sparneuwagen": {
    "anzahl": 0,
@@ -732,7 +717,7 @@
   }
  ],
  "ruhezeit_beim_lauf": false,
- "stand": "2026-11-29T16:17:39+01:00",
+ "stand": "2026-11-29T16:47:39+01:00",
  "version": 1,
  "warteschlange": [
   {
