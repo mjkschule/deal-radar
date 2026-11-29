@@ -258,7 +258,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-29T13:17:41+01:00",
+    "last_seen": "2026-11-29T13:47:41+01:00",
     "leasing": {},
     "price": 159.9,
     "product_id": "basic-puffer-coat-feather-gray",
@@ -282,7 +282,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-29T13:17:41+01:00",
+    "last_seen": "2026-11-29T13:47:41+01:00",
     "leasing": {},
     "price": 159.9,
     "product_id": "basic-puffer-coat-light-bottle",
@@ -850,7 +850,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-29T13:17:41+01:00",
+    "last_seen": "2026-11-29T13:47:41+01:00",
     "leasing": {},
     "price": 184.9,
     "product_id": "epson-et-2922",
@@ -873,7 +873,7 @@
      "evtl. nur per App",
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-29T13:17:41+01:00",
+    "last_seen": "2026-11-29T13:47:41+01:00",
     "leasing": {},
     "price": 174.99,
     "product_id": "epson-et-2922",
@@ -895,7 +895,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-29T13:17:41+01:00",
+    "last_seen": "2026-11-29T13:47:41+01:00",
     "leasing": {},
     "price": 199.9,
     "product_id": "epson-et-2922",
@@ -921,7 +921,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-29T13:17:41+01:00",
+    "last_seen": "2026-11-29T13:47:41+01:00",
     "leasing": {},
     "price": 78.55,
     "product_id": "lenovo-l24-4e",
@@ -971,7 +971,7 @@
      "nur für Neukunden",
      "Preis evtl. inkl. Cashback/Payback"
     ],
-    "last_seen": "2026-11-29T13:17:41+01:00",
+    "last_seen": "2026-11-29T13:47:41+01:00",
     "leasing": {},
     "price": 184.0,
     "product_id": "makita-dhp490rfx3",
@@ -1043,7 +1043,7 @@
      "Marketplace-Händler",
      "bitte prüfen: VESA"
     ],
-    "last_seen": "2026-11-29T13:17:41+01:00",
+    "last_seen": "2026-11-29T13:47:41+01:00",
     "leasing": {},
     "price": 85.89,
     "product_id": "monitor-24-allgemein",
@@ -1313,7 +1313,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-29T13:17:41+01:00",
+    "last_seen": "2026-11-29T13:47:41+01:00",
     "leasing": {},
     "price": 139.99,
     "product_id": "ninja-max-6-in-1-dual-zone-heissluftfrit",
@@ -2327,7 +2327,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-29T13:17:41+01:00",
+    "last_seen": "2026-11-29T13:47:41+01:00",
     "leasing": {},
     "price": 44.95,
     "product_id": "wandhalterung-c27f396",
@@ -2352,7 +2352,7 @@
      "Versand unbekannt",
      "bitte prüfen: schwenkbar"
     ],
-    "last_seen": "2026-11-29T13:17:41+01:00",
+    "last_seen": "2026-11-29T13:47:41+01:00",
     "leasing": {},
     "price": 12.0,
     "product_id": "wandhalterung-c27f396",
@@ -2374,7 +2374,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-29T13:17:41+01:00",
+    "last_seen": "2026-11-29T13:47:41+01:00",
     "leasing": {},
     "price": 9.99,
     "product_id": "wandhalterung-c27f396",
@@ -2397,7 +2397,7 @@
      "Versand unbekannt",
      "bitte prüfen: schwenkbar"
     ],
-    "last_seen": "2026-11-29T13:17:41+01:00",
+    "last_seen": "2026-11-29T13:47:41+01:00",
     "leasing": {},
     "price": 35.99,
     "product_id": "wandhalterung-c27f396",
@@ -2420,9 +2420,9 @@
  "bot_name": "MJK_Dealradar_bot",
  "cache": {
   "blogs": {
-   "dealdoktor": "2026-11-29T13:17:41+01:00",
-   "mein-deal": "2026-11-29T13:17:41+01:00",
-   "mytopdeals": "2026-11-29T13:17:41+01:00"
+   "dealdoktor": "2026-11-29T13:47:41+01:00",
+   "mein-deal": "2026-11-29T13:47:41+01:00",
+   "mytopdeals": "2026-11-29T13:47:41+01:00"
   },
   "gutscheine": [],
   "hersteller": {
@@ -2504,62 +2504,62 @@
    "amazon|12.00"
   ]
  },
- "letzter_lauf": "2026-11-29T13:17:41+01:00",
+ "letzter_lauf": "2026-11-29T13:47:41+01:00",
  "quellen": {
   "dealdoktor": {
    "anzahl": 0,
-   "dauer_s": 5.4,
+   "dauer_s": 4.6,
    "meldung": "10 Beiträge (1 Feed-Seite)",
    "status": "ok",
-   "zeit": "2026-11-29T13:17:41+01:00"
+   "zeit": "2026-11-29T13:47:41+01:00"
   },
   "ebay": {
    "dauer_s": 0.0,
    "meldung": "deaktiviert – keine eBay-API-Schlüssel hinterlegt",
    "status": "deaktiviert",
-   "zeit": "2026-11-29T13:17:41+01:00"
+   "zeit": "2026-11-29T13:47:41+01:00"
   },
   "hersteller": {
    "anzahl": 0,
    "dauer_s": 0.0,
    "meldung": "Tefal: 1942 Seiten, 0 passende Produkte, 0 gelesen; Cosori: 34 Seiten, 0 passende Produkte, 0 gelesen",
    "status": "ok",
-   "zeit": "2026-11-29T13:17:41+01:00"
+   "zeit": "2026-11-29T13:47:41+01:00"
   },
   "leasingmarkt": {
    "anzahl": 29,
    "dauer_s": 72.0,
-   "meldung": "18 Seiten, 0 Detailseiten geladen; 270 Angebote geprüft, 29 elektrisch",
+   "meldung": "nur alle 110 Min. abgefragt – Stand 13:17 Uhr",
    "status": "ok",
    "zeit": "2026-11-29T13:17:41+01:00"
   },
   "mein-deal": {
    "anzahl": 0,
-   "dauer_s": 9.4,
+   "dauer_s": 9.3,
    "meldung": "32 Beiträge (2 Feed-Seiten)",
    "status": "ok",
-   "zeit": "2026-11-29T13:17:41+01:00"
+   "zeit": "2026-11-29T13:47:41+01:00"
   },
   "mydealz": {
    "anzahl": 8,
-   "dauer_s": 59.2,
+   "dauer_s": 57.6,
    "meldung": "17/17 Feeds gelesen",
    "status": "ok",
-   "zeit": "2026-11-29T13:17:41+01:00"
+   "zeit": "2026-11-29T13:47:41+01:00"
   },
   "mytopdeals": {
    "anzahl": 0,
-   "dauer_s": 3.6,
+   "dauer_s": 3.9,
    "meldung": "10 Beiträge (1 Feed-Seite)",
    "status": "ok",
-   "zeit": "2026-11-29T13:17:41+01:00"
+   "zeit": "2026-11-29T13:47:41+01:00"
   },
   "postfach": {
    "anzahl": 0,
-   "dauer_s": 30.8,
+   "dauer_s": 2.3,
    "meldung": "15 Mails, 0 Preisalarme mit Treffer, 0 Gutscheine; übersprungen: 6 Bestätigung, 5 Newsletter",
    "status": "ok",
-   "zeit": "2026-11-29T13:17:41+01:00"
+   "zeit": "2026-11-29T13:47:41+01:00"
   },
   "schnaeppchenfuchs": {
    "meldung": "in config.yaml ausgeschaltet",
@@ -2567,15 +2567,15 @@
   },
   "shop": {
    "anzahl": 5,
-   "dauer_s": 22.2,
+   "dauer_s": 21.7,
    "meldung": "5/5 Shop-Seiten gelesen",
    "status": "ok",
-   "zeit": "2026-11-29T13:17:41+01:00"
+   "zeit": "2026-11-29T13:47:41+01:00"
   },
   "sparneuwagen": {
    "anzahl": 0,
    "dauer_s": 4.8,
-   "meldung": "25 Artikel im Feed",
+   "meldung": "nur alle 110 Min. abgefragt – Stand 13:17 Uhr",
    "status": "ok",
    "zeit": "2026-11-29T13:17:41+01:00"
   }
@@ -2583,6 +2583,33 @@
  "quellen_fehler": {},
  "rabattknaller": {
   "angebote": {
+   "amazon|https://www.mein-deal.com/cosori-caf-dc861-aeu/": {
+    "abzuege": [],
+    "bezug": 236.0,
+    "ean": "",
+    "first_seen": "2026-11-29T13:47:41+01:00",
+    "h": "930dd71584",
+    "heiss": false,
+    "hints": [],
+    "hitze": null,
+    "kategorie": "airfryer",
+    "kategorie_name": "Airfryer",
+    "last_seen": "2026-11-29T13:47:41+01:00",
+    "leasing": {},
+    "price": 148.99,
+    "product_id": "knaller:airfryer",
+    "rabatt": 37,
+    "shipping": null,
+    "shop": "Amazon",
+    "source": "mein-deal",
+    "status": "ok",
+    "status_reason": "",
+    "title": "🍖 COSORI Airfryer Turbo Tower Compact mit 2 Kammern für 148,99€ (statt 236€)",
+    "url": "https://www.mein-deal.com/cosori-caf-dc861-aeu/",
+    "vergleichspreis": 148.99,
+    "vertrauen": [],
+    "weitere_quellen": []
+   },
    "amazon|https://www.mydealz.de/deals/cosori-heissluftfritteuse-62-l-mit-beleuchtetem-sichtfenster-12-in-1-1700-w-2879469": {
     "abzuege": [],
     "bezug": 99.99,
@@ -2594,7 +2621,7 @@
     "hitze": null,
     "kategorie": "airfryer",
     "kategorie_name": "Airfryer",
-    "last_seen": "2026-11-29T13:17:41+01:00",
+    "last_seen": "2026-11-29T13:47:41+01:00",
     "leasing": {},
     "price": 59.99,
     "product_id": "knaller:airfryer",
@@ -2621,7 +2648,7 @@
     "hitze": null,
     "kategorie": "wasserkocher",
     "kategorie_name": "Wasserkocher",
-    "last_seen": "2026-11-29T13:17:41+01:00",
+    "last_seen": "2026-11-29T13:47:41+01:00",
     "leasing": {},
     "price": 24.99,
     "product_id": "knaller:wasserkocher",
@@ -2677,7 +2704,7 @@
     "hitze": null,
     "kategorie": "airfryer",
     "kategorie_name": "Airfryer",
-    "last_seen": "2026-11-29T13:17:41+01:00",
+    "last_seen": "2026-11-29T13:47:41+01:00",
     "leasing": {},
     "price": 34.99,
     "product_id": "knaller:airfryer",
@@ -2706,7 +2733,7 @@
     "hitze": null,
     "kategorie": "schlagbohrset",
     "kategorie_name": "Akku-Schlagbohrschrauber-Set",
-    "last_seen": "2026-11-29T13:17:41+01:00",
+    "last_seen": "2026-11-29T13:47:41+01:00",
     "leasing": {},
     "price": 122.5,
     "product_id": "knaller:schlagbohrset",
@@ -2765,7 +2792,7 @@
     "hitze": null,
     "kategorie": "monitor",
     "kategorie_name": "Computer-Monitor",
-    "last_seen": "2026-11-29T13:17:41+01:00",
+    "last_seen": "2026-11-29T13:47:41+01:00",
     "leasing": {},
     "price": 154.99,
     "product_id": "knaller:monitor",
@@ -2849,7 +2876,7 @@
     "hitze": null,
     "kategorie": "airfryer",
     "kategorie_name": "Airfryer",
-    "last_seen": "2026-11-29T13:17:41+01:00",
+    "last_seen": "2026-11-29T13:47:41+01:00",
     "leasing": {},
     "price": 33.0,
     "product_id": "knaller:airfryer",
@@ -2867,6 +2894,7 @@
    }
   },
   "gemeldet": {
+   "amazon|https://www.mein-deal.com/cosori-caf-dc861-aeu/": 148.99,
    "amazon|https://www.mydealz.de/deals/cosori-heissluftfritteuse-62-l-mit-beleuchtetem-sichtfenster-12-in-1-1700-w-2879469": 59.99,
    "amazon|https://www.mydealz.de/deals/russell-hobbs-inspire-wasserkocher-grau-17-l-2400-w-2873558": 24.99,
    "dealdoktor|https://www.dealdoktor.de/koorui-e2711f-27-zoll-monitor/": 52.57,
@@ -3196,6 +3224,36 @@
    "typ": "knaller",
    "url": "https://www.mydealz.de/deals/cb-payback-ninja-crispi-4-in-1-glas-air-fryer-uber-corporate-benefits-2885109",
    "zeit": "2026-11-29T08:47:39+01:00",
+   "ziel_erreicht": false
+  },
+  {
+   "art": "uebersicht",
+   "buttons": [
+    [
+     {
+      "callback_data": "i:knaller:930dd71584",
+      "text": "🙈 Ignorieren"
+     }
+    ],
+    [
+     {
+      "text": "🔗 Zum Angebot",
+      "url": "https://www.mein-deal.com/cosori-caf-dc861-aeu/"
+     }
+    ]
+   ],
+   "hitze": null,
+   "id": "1f7d0ad618",
+   "name": "Airfryer: 🍖 COSORI Airfryer Turbo Tower Compact mit 2 Kammern für 148,99€ (statt",
+   "preis": 148.99,
+   "produkt": "knaller",
+   "rabatt": 37,
+   "score": null,
+   "shop": "Amazon",
+   "text": "💥 <b>Rabattknaller: Airfryer</b>\n<b>🍖 COSORI Airfryer Turbo Tower Compact mit 2 Kammern für 148,99€ (statt 236€)</b>\n💶 <b>148,99 €</b> bei Amazon\n−37 % ggü. Preisvergleich 236,00 €\n<i>Quelle: mein-deal · nicht auf deiner Produktliste</i>\n🔗 <a href=\"https://www.mein-deal.com/cosori-caf-dc861-aeu/\">Zum Angebot</a>",
+   "typ": "knaller",
+   "url": "https://www.mein-deal.com/cosori-caf-dc861-aeu/",
+   "zeit": "2026-11-29T13:47:41+01:00",
    "ziel_erreicht": false
   }
  ]
