@@ -300,7 +300,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-30T15:47:39+01:00",
+    "last_seen": "2026-11-30T16:17:42+01:00",
     "leasing": {},
     "price": 159.9,
     "product_id": "basic-puffer-coat-feather-gray",
@@ -324,7 +324,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-30T15:47:39+01:00",
+    "last_seen": "2026-11-30T16:17:42+01:00",
     "leasing": {},
     "price": 159.9,
     "product_id": "basic-puffer-coat-light-bottle",
@@ -914,7 +914,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-30T15:47:39+01:00",
+    "last_seen": "2026-11-30T16:17:42+01:00",
     "leasing": {},
     "price": 184.9,
     "product_id": "epson-et-2922",
@@ -937,7 +937,7 @@
      "evtl. nur per App",
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-30T15:47:39+01:00",
+    "last_seen": "2026-11-30T16:17:42+01:00",
     "leasing": {},
     "price": 174.99,
     "product_id": "epson-et-2922",
@@ -959,7 +959,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-30T15:47:39+01:00",
+    "last_seen": "2026-11-30T16:17:42+01:00",
     "leasing": {},
     "price": 199.9,
     "product_id": "epson-et-2922",
@@ -985,7 +985,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-30T15:47:39+01:00",
+    "last_seen": "2026-11-30T16:17:42+01:00",
     "leasing": {},
     "price": 78.55,
     "product_id": "lenovo-l24-4e",
@@ -1035,7 +1035,7 @@
      "nur für Neukunden",
      "Preis evtl. inkl. Cashback/Payback"
     ],
-    "last_seen": "2026-11-30T15:47:39+01:00",
+    "last_seen": "2026-11-30T16:17:42+01:00",
     "leasing": {},
     "price": 184.0,
     "product_id": "makita-dhp490rfx3",
@@ -1107,7 +1107,7 @@
      "Marketplace-Händler",
      "bitte prüfen: VESA"
     ],
-    "last_seen": "2026-11-30T15:47:39+01:00",
+    "last_seen": "2026-11-30T16:17:42+01:00",
     "leasing": {},
     "price": 85.89,
     "product_id": "monitor-24-allgemein",
@@ -1422,7 +1422,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-30T15:47:39+01:00",
+    "last_seen": "2026-11-30T16:17:42+01:00",
     "leasing": {},
     "price": 139.99,
     "product_id": "ninja-max-6-in-1-dual-zone-heissluftfrit",
@@ -2436,7 +2436,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-30T15:47:39+01:00",
+    "last_seen": "2026-11-30T16:17:42+01:00",
     "leasing": {},
     "price": 44.95,
     "product_id": "wandhalterung-c27f396",
@@ -2461,7 +2461,7 @@
      "Versand unbekannt",
      "bitte prüfen: schwenkbar"
     ],
-    "last_seen": "2026-11-30T15:47:39+01:00",
+    "last_seen": "2026-11-30T16:17:42+01:00",
     "leasing": {},
     "price": 12.0,
     "product_id": "wandhalterung-c27f396",
@@ -2483,7 +2483,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-30T15:47:39+01:00",
+    "last_seen": "2026-11-30T16:17:42+01:00",
     "leasing": {},
     "price": 9.99,
     "product_id": "wandhalterung-c27f396",
@@ -2506,7 +2506,7 @@
      "Versand unbekannt",
      "bitte prüfen: schwenkbar"
     ],
-    "last_seen": "2026-11-30T15:47:39+01:00",
+    "last_seen": "2026-11-30T16:17:42+01:00",
     "leasing": {},
     "price": 35.99,
     "product_id": "wandhalterung-c27f396",
@@ -2529,9 +2529,9 @@
  "bot_name": "MJK_Dealradar_bot",
  "cache": {
   "blogs": {
-   "dealdoktor": "2026-11-30T15:47:39+01:00",
-   "mein-deal": "2026-11-30T15:47:39+01:00",
-   "mytopdeals": "2026-11-30T15:47:39+01:00"
+   "dealdoktor": "2026-11-30T16:17:42+01:00",
+   "mein-deal": "2026-11-30T16:17:42+01:00",
+   "mytopdeals": "2026-11-30T16:17:42+01:00"
   },
   "gutscheine": [],
   "hersteller": {
@@ -2619,62 +2619,62 @@
    "amazon|12.00"
   ]
  },
- "letzter_lauf": "2026-11-30T15:47:39+01:00",
+ "letzter_lauf": "2026-11-30T16:17:42+01:00",
  "quellen": {
   "dealdoktor": {
    "anzahl": 0,
-   "dauer_s": 4.4,
+   "dauer_s": 4.3,
    "meldung": "10 Beiträge (1 Feed-Seite)",
    "status": "ok",
-   "zeit": "2026-11-30T15:47:39+01:00"
+   "zeit": "2026-11-30T16:17:42+01:00"
   },
   "ebay": {
    "dauer_s": 0.0,
    "meldung": "deaktiviert – keine eBay-API-Schlüssel hinterlegt",
    "status": "deaktiviert",
-   "zeit": "2026-11-30T15:47:39+01:00"
+   "zeit": "2026-11-30T16:17:42+01:00"
   },
   "hersteller": {
    "anzahl": 0,
    "dauer_s": 0.0,
    "meldung": "Tefal: 1942 Seiten, 0 passende Produkte, 0 gelesen; Cosori: 34 Seiten, 0 passende Produkte, 0 gelesen",
    "status": "ok",
-   "zeit": "2026-11-30T15:47:39+01:00"
+   "zeit": "2026-11-30T16:17:42+01:00"
   },
   "leasingmarkt": {
    "anzahl": 29,
    "dauer_s": 72.1,
-   "meldung": "18 Seiten, 0 Detailseiten geladen; 270 Angebote geprüft, 29 elektrisch",
+   "meldung": "nur alle 110 Min. abgefragt – Stand 15:47 Uhr",
    "status": "ok",
    "zeit": "2026-11-30T15:47:39+01:00"
   },
   "mein-deal": {
    "anzahl": 0,
-   "dauer_s": 8.7,
+   "dauer_s": 9.3,
    "meldung": "32 Beiträge (2 Feed-Seiten)",
    "status": "ok",
-   "zeit": "2026-11-30T15:47:39+01:00"
+   "zeit": "2026-11-30T16:17:42+01:00"
   },
   "mydealz": {
    "anzahl": 8,
-   "dauer_s": 57.1,
+   "dauer_s": 58.0,
    "meldung": "17/17 Feeds gelesen",
    "status": "ok",
-   "zeit": "2026-11-30T15:47:39+01:00"
+   "zeit": "2026-11-30T16:17:42+01:00"
   },
   "mytopdeals": {
    "anzahl": 0,
-   "dauer_s": 3.8,
+   "dauer_s": 4.2,
    "meldung": "10 Beiträge (1 Feed-Seite)",
    "status": "ok",
-   "zeit": "2026-11-30T15:47:39+01:00"
+   "zeit": "2026-11-30T16:17:42+01:00"
   },
   "postfach": {
    "anzahl": 0,
-   "dauer_s": 2.1,
+   "dauer_s": 0.7,
    "meldung": "15 Mails, 0 Preisalarme mit Treffer, 0 Gutscheine; übersprungen: 6 Bestätigung, 5 Newsletter",
    "status": "ok",
-   "zeit": "2026-11-30T15:47:39+01:00"
+   "zeit": "2026-11-30T16:17:42+01:00"
   },
   "schnaeppchenfuchs": {
    "meldung": "in config.yaml ausgeschaltet",
@@ -2682,10 +2682,10 @@
   },
   "shop": {
    "anzahl": 5,
-   "dauer_s": 21.3,
+   "dauer_s": 21.9,
    "meldung": "5/5 Shop-Seiten gelesen",
    "status": "ok",
-   "zeit": "2026-11-30T15:47:39+01:00"
+   "zeit": "2026-11-30T16:17:42+01:00"
   },
   "sparneuwagen": {
    "anzahl": 0,
@@ -2736,7 +2736,7 @@
     "hitze": null,
     "kategorie": "airfryer",
     "kategorie_name": "Airfryer",
-    "last_seen": "2026-11-30T15:47:39+01:00",
+    "last_seen": "2026-11-30T16:17:42+01:00",
     "leasing": {},
     "price": 59.99,
     "product_id": "knaller:airfryer",
@@ -2763,7 +2763,7 @@
     "hitze": null,
     "kategorie": "wasserkocher",
     "kategorie_name": "Wasserkocher",
-    "last_seen": "2026-11-30T15:47:39+01:00",
+    "last_seen": "2026-11-30T16:17:42+01:00",
     "leasing": {},
     "price": 24.99,
     "product_id": "knaller:wasserkocher",
@@ -2792,7 +2792,7 @@
     "hitze": null,
     "kategorie": "schlagbohrset",
     "kategorie_name": "Akku-Schlagbohrschrauber-Set",
-    "last_seen": "2026-11-30T15:47:39+01:00",
+    "last_seen": "2026-11-30T16:17:42+01:00",
     "leasing": {},
     "price": 122.5,
     "product_id": "knaller:schlagbohrset",
@@ -2851,7 +2851,7 @@
     "hitze": null,
     "kategorie": "monitor",
     "kategorie_name": "Computer-Monitor",
-    "last_seen": "2026-11-30T15:47:39+01:00",
+    "last_seen": "2026-11-30T16:17:42+01:00",
     "leasing": {},
     "price": 154.99,
     "product_id": "knaller:monitor",
@@ -2937,7 +2937,7 @@
     "hitze": null,
     "kategorie": "airfryer",
     "kategorie_name": "Airfryer",
-    "last_seen": "2026-11-30T15:47:39+01:00",
+    "last_seen": "2026-11-30T16:17:42+01:00",
     "leasing": {},
     "price": 33.0,
     "product_id": "knaller:airfryer",
