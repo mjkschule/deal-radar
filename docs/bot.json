@@ -1,7 +1,7 @@
 {
  "enddatum": "2026-11-30T23:59+01:00",
  "gutscheine": [],
- "letzter_lauf": "2026-11-30T14:17:43+01:00",
+ "letzter_lauf": "2026-11-30T14:47:42+01:00",
  "produkte": {
   "akku-schlagbohrschrauber": {
    "aktiv": true,
@@ -32,7 +32,7 @@
    ],
    "bester": {
     "effektivpreis": 159.9,
-    "gesehen": "2026-11-30T14:17:43+01:00",
+    "gesehen": "2026-11-30T14:47:42+01:00",
     "hinweise": [
      "Versand unbekannt"
     ],
@@ -70,7 +70,7 @@
    ],
    "bester": {
     "effektivpreis": 159.9,
-    "gesehen": "2026-11-30T14:17:43+01:00",
+    "gesehen": "2026-11-30T14:47:42+01:00",
     "hinweise": [
      "Versand unbekannt"
     ],
@@ -182,7 +182,7 @@
    ],
    "bester": {
     "effektivpreis": 174.99,
-    "gesehen": "2026-11-30T14:17:43+01:00",
+    "gesehen": "2026-11-30T14:47:42+01:00",
     "hinweise": [
      "evtl. nur per App",
      "Versand unbekannt"
@@ -236,7 +236,7 @@
    ],
    "bester": {
     "effektivpreis": 78.55,
-    "gesehen": "2026-11-30T14:17:43+01:00",
+    "gesehen": "2026-11-30T14:47:42+01:00",
     "hinweise": [
      "Versand unbekannt"
     ],
@@ -295,6 +295,20 @@
    "alternativen": [],
    "angebote": [
     {
+     "h": "55af2194e1",
+     "preis": 15.19,
+     "shop": "Amazon",
+     "titel": "107° - [Prime] Anker Nano Hub Kompakter 6-in-1 USB-C Hub mit 85W PD-Ladefunktion 4K@60Hz HDMI 10Gbps",
+     "url": "https://www.mydealz.de/deals/prime-anker-nano-hub-kompakter-6-in-1-usb-c-hub-mit-85w-pd-ladefunktion-4k-at-60hz-hdmi-10gbps-usb-c5gbps-usb-a-sd-tf-kartenleser-macbook-2867801"
+    },
+    {
+     "h": "bd0f48eb2f",
+     "preis": 17.99,
+     "shop": "Amazon",
+     "titel": "110° - Hasbro Doktor Bibber elektronisches Brettspiel in Tragebox (ab 6 Jahren, 1+ Spieler, 2 Spielm",
+     "url": "https://www.mydealz.de/deals/hasbro-doktor-bibber-elektronisches-brettspiel-in-tragebox-ab-6-jahren-1-spieler-2-spielmodi-gerausche-leuchtende-nase-12-autschis-2886068"
+    },
+    {
      "h": "1d1511986c",
      "preis": 139.99,
      "shop": "sharkninja.de",
@@ -303,29 +317,30 @@
     }
    ],
    "bester": {
-    "effektivpreis": 139.99,
-    "gesehen": "2026-11-30T14:17:43+01:00",
+    "effektivpreis": 15.19,
+    "gesehen": "2026-11-30T14:47:42+01:00",
     "hinweise": [
+     "evtl. nur mit Prime",
      "Versand unbekannt"
     ],
-    "preis": 139.99,
-    "quelle": "shop",
+    "preis": 15.19,
+    "quelle": "mydealz",
     "rate": null,
     "rechenweg": "",
-    "shop": "sharkninja.de",
-    "titel": "Ninja MAX 6-in-1 Dual Zone Heißluftfritteuse 9,5 L",
-    "url": "https://www.sharkninja.de/ninja-max-6-in-1-dual-zone-heissluftfritteuse-95-l/DZ400EUCYD.html?dwvar_DZ400EUCYD_color=434D61",
+    "shop": "Amazon",
+    "titel": "107° - [Prime] Anker Nano Hub Kompakter 6-in-1 USB-C Hub mit 85W PD-Ladefunktion 4K@60Hz HDMI 10Gbps USB-C,5Gbps USB-A, SD-/TF-Kartenleser MacBook",
+    "url": "https://www.mydealz.de/deals/prime-anker-nano-hub-kompakter-6-in-1-usb-c-hub-mit-85w-pd-ladefunktion-4k-at-60hz-hdmi-10gbps-usb-c5gbps-usb-a-sd-tf-kartenleser-macbook-2867801",
     "versand": null,
     "vertrauen": []
    },
    "kategorie": "sonstiges",
-   "kaufen_oder_warten": "🤔 Heute ist Cyber Monday – danach wird es bis Weihnachten selten günstiger",
+   "kaufen_oder_warten": "✅ Kaufen: Zielpreis erreicht",
    "name": "Ninja MAX 6-in-1 Dual Zone Heißluftfritteuse 9,5 L",
-   "score": 0,
-   "tiefstpreis": 99.98,
+   "score": 100,
+   "tiefstpreis": 15.19,
    "tiefstpreis_shop": "Amazon",
    "typ": "produkt",
-   "ziel_erreicht": false,
+   "ziel_erreicht": true,
    "zielpreis": 125.0
   },
   "opel-frontera-electric-leasing": {
@@ -431,7 +446,7 @@
    ],
    "bester": {
     "effektivpreis": 35.99,
-    "gesehen": "2026-11-30T14:17:43+01:00",
+    "gesehen": "2026-11-30T14:47:42+01:00",
     "hinweise": [
      "Versand unbekannt",
      "bitte prüfen: schwenkbar"
@@ -460,23 +475,23 @@
  "quellen": {
   "dealdoktor": {
    "anzahl": 0,
-   "dauer_s": 4.2,
+   "dauer_s": 4.6,
    "meldung": "10 Beiträge (1 Feed-Seite)",
    "status": "ok",
-   "zeit": "2026-11-30T14:17:43+01:00"
+   "zeit": "2026-11-30T14:47:42+01:00"
   },
   "ebay": {
    "dauer_s": 0.0,
    "meldung": "deaktiviert – keine eBay-API-Schlüssel hinterlegt",
    "status": "deaktiviert",
-   "zeit": "2026-11-30T14:17:43+01:00"
+   "zeit": "2026-11-30T14:47:42+01:00"
   },
   "hersteller": {
    "anzahl": 0,
    "dauer_s": 0.0,
    "meldung": "Tefal: 1942 Seiten, 0 passende Produkte, 0 gelesen; Cosori: 34 Seiten, 0 passende Produkte, 0 gelesen",
    "status": "ok",
-   "zeit": "2026-11-30T14:17:43+01:00"
+   "zeit": "2026-11-30T14:47:42+01:00"
   },
   "leasingmarkt": {
    "anzahl": 29,
@@ -487,31 +502,31 @@
   },
   "mein-deal": {
    "anzahl": 0,
-   "dauer_s": 9.1,
+   "dauer_s": 8.9,
    "meldung": "32 Beiträge (2 Feed-Seiten)",
    "status": "ok",
-   "zeit": "2026-11-30T14:17:43+01:00"
+   "zeit": "2026-11-30T14:47:42+01:00"
   },
   "mydealz": {
-   "anzahl": 8,
-   "dauer_s": 58.5,
+   "anzahl": 10,
+   "dauer_s": 56.8,
    "meldung": "17/17 Feeds gelesen",
    "status": "ok",
-   "zeit": "2026-11-30T14:17:43+01:00"
+   "zeit": "2026-11-30T14:47:42+01:00"
   },
   "mytopdeals": {
    "anzahl": 0,
-   "dauer_s": 3.5,
+   "dauer_s": 3.9,
    "meldung": "10 Beiträge (1 Feed-Seite)",
    "status": "ok",
-   "zeit": "2026-11-30T14:17:43+01:00"
+   "zeit": "2026-11-30T14:47:42+01:00"
   },
   "postfach": {
    "anzahl": 0,
-   "dauer_s": 8.6,
+   "dauer_s": 2.1,
    "meldung": "15 Mails, 0 Preisalarme mit Treffer, 0 Gutscheine; übersprungen: 6 Bestätigung, 5 Newsletter",
    "status": "ok",
-   "zeit": "2026-11-30T14:17:43+01:00"
+   "zeit": "2026-11-30T14:47:42+01:00"
   },
   "schnaeppchenfuchs": {
    "meldung": "in config.yaml ausgeschaltet",
@@ -519,10 +534,10 @@
   },
   "shop": {
    "anzahl": 5,
-   "dauer_s": 21.8,
+   "dauer_s": 21.7,
    "meldung": "5/5 Shop-Seiten gelesen",
    "status": "ok",
-   "zeit": "2026-11-30T14:17:43+01:00"
+   "zeit": "2026-11-30T14:47:42+01:00"
   },
   "sparneuwagen": {
    "anzahl": 0,
@@ -634,7 +649,7 @@
   }
  ],
  "ruhezeit_beim_lauf": false,
- "stand": "2026-11-30T14:17:43+01:00",
+ "stand": "2026-11-30T14:47:42+01:00",
  "version": 1,
  "warteschlange": [
   {

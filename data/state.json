@@ -132,6 +132,10 @@
    "abgelaufen": false,
    "geprueft": "2026-11-27T14:09:56+01:00"
   },
+  "https://www.mydealz.de/deals/prime-anker-nano-hub-kompakter-6-in-1-usb-c-hub-mit-85w-pd-ladefunktion-4k-at-60hz-hdmi-10gbps-usb-c5gbps-usb-a-sd-tf-kartenleser-macbook-2867801": {
+   "abgelaufen": false,
+   "geprueft": "2026-11-30T14:47:42+01:00"
+  },
   "https://www.mydealz.de/deals/prime-cecotec-cecofry-firedome-6000-heissluftfritteuse-indoor-grill-6-l-2400-w-temperaturfuhler-bis-260-c-2878798": {
    "abgelaufen": true,
    "geprueft": "2026-11-25T21:42:13+01:00"
@@ -296,7 +300,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-30T14:17:43+01:00",
+    "last_seen": "2026-11-30T14:47:42+01:00",
     "leasing": {},
     "price": 159.9,
     "product_id": "basic-puffer-coat-feather-gray",
@@ -320,7 +324,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-30T14:17:43+01:00",
+    "last_seen": "2026-11-30T14:47:42+01:00",
     "leasing": {},
     "price": 159.9,
     "product_id": "basic-puffer-coat-light-bottle",
@@ -910,7 +914,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-30T14:17:43+01:00",
+    "last_seen": "2026-11-30T14:47:42+01:00",
     "leasing": {},
     "price": 184.9,
     "product_id": "epson-et-2922",
@@ -933,7 +937,7 @@
      "evtl. nur per App",
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-30T14:17:43+01:00",
+    "last_seen": "2026-11-30T14:47:42+01:00",
     "leasing": {},
     "price": 174.99,
     "product_id": "epson-et-2922",
@@ -955,7 +959,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-30T14:17:43+01:00",
+    "last_seen": "2026-11-30T14:47:42+01:00",
     "leasing": {},
     "price": 199.9,
     "product_id": "epson-et-2922",
@@ -981,7 +985,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-30T14:17:43+01:00",
+    "last_seen": "2026-11-30T14:47:42+01:00",
     "leasing": {},
     "price": 78.55,
     "product_id": "lenovo-l24-4e",
@@ -1031,7 +1035,7 @@
      "nur für Neukunden",
      "Preis evtl. inkl. Cashback/Payback"
     ],
-    "last_seen": "2026-11-30T14:17:43+01:00",
+    "last_seen": "2026-11-30T14:47:42+01:00",
     "leasing": {},
     "price": 184.0,
     "product_id": "makita-dhp490rfx3",
@@ -1103,7 +1107,7 @@
      "Marketplace-Händler",
      "bitte prüfen: VESA"
     ],
-    "last_seen": "2026-11-30T14:17:43+01:00",
+    "last_seen": "2026-11-30T14:47:42+01:00",
     "leasing": {},
     "price": 85.89,
     "product_id": "monitor-24-allgemein",
@@ -1303,20 +1307,43 @@
     "ean": "",
     "first_seen": "2026-11-30T13:17:39+01:00",
     "hints": [
-     "evtl. nur mit Prime"
+     "Versand unbekannt"
     ],
-    "last_seen": "2026-11-30T13:17:39+01:00",
+    "last_seen": "2026-11-30T14:47:42+01:00",
     "leasing": {},
     "price": 17.99,
     "product_id": "ninja-max-6-in-1-dual-zone-heissluftfrit",
-    "shipping": 0.0,
+    "shipping": null,
     "shop": "Amazon",
     "source": "mydealz",
-    "status": "verdaechtig",
-    "status_reason": "unter 40 % des Medians (58,98 €)",
-    "title": "Hasbro Doktor Bibber elektronisches Brettspiel in Tragebox (ab 6 Jahren, 1+ Spieler, 2 Spielmodi, Geräusche & leuchtende Nase, 12 Autschis)",
+    "status": "ok",
+    "status_reason": "",
+    "title": "110° - Hasbro Doktor Bibber elektronisches Brettspiel in Tragebox (ab 6 Jahren, 1+ Spieler, 2 Spielmodi, Geräusche & leuchtende Nase, 12 Autschis)",
     "url": "https://www.mydealz.de/deals/hasbro-doktor-bibber-elektronisches-brettspiel-in-tragebox-ab-6-jahren-1-spieler-2-spielmodi-gerausche-leuchtende-nase-12-autschis-2886068",
     "vergleichspreis": 17.99,
+    "vertrauen": [],
+    "weitere_quellen": []
+   },
+   "amazon|https://www.mydealz.de/deals/prime-anker-nano-hub-kompakter-6-in-1-usb-c-hub-mit-85w-pd-ladefunktion-4k-at-60hz-hdmi-10gbps-usb-c5gbps-usb-a-sd-tf-kartenleser-macbook-2867801": {
+    "abzuege": [],
+    "ean": "",
+    "first_seen": "2026-11-30T14:47:42+01:00",
+    "hints": [
+     "evtl. nur mit Prime",
+     "Versand unbekannt"
+    ],
+    "last_seen": "2026-11-30T14:47:42+01:00",
+    "leasing": {},
+    "price": 15.19,
+    "product_id": "ninja-max-6-in-1-dual-zone-heissluftfrit",
+    "shipping": null,
+    "shop": "Amazon",
+    "source": "mydealz",
+    "status": "ok",
+    "status_reason": "",
+    "title": "107° - [Prime] Anker Nano Hub Kompakter 6-in-1 USB-C Hub mit 85W PD-Ladefunktion 4K@60Hz HDMI 10Gbps USB-C,5Gbps USB-A, SD-/TF-Kartenleser MacBook",
+    "url": "https://www.mydealz.de/deals/prime-anker-nano-hub-kompakter-6-in-1-usb-c-hub-mit-85w-pd-ladefunktion-4k-at-60hz-hdmi-10gbps-usb-c5gbps-usb-a-sd-tf-kartenleser-macbook-2867801",
+    "vergleichspreis": 15.19,
     "vertrauen": [],
     "weitere_quellen": []
    },
@@ -1395,7 +1422,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-30T14:17:43+01:00",
+    "last_seen": "2026-11-30T14:47:42+01:00",
     "leasing": {},
     "price": 139.99,
     "product_id": "ninja-max-6-in-1-dual-zone-heissluftfrit",
@@ -2409,7 +2436,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-30T14:17:43+01:00",
+    "last_seen": "2026-11-30T14:47:42+01:00",
     "leasing": {},
     "price": 44.95,
     "product_id": "wandhalterung-c27f396",
@@ -2434,7 +2461,7 @@
      "Versand unbekannt",
      "bitte prüfen: schwenkbar"
     ],
-    "last_seen": "2026-11-30T14:17:43+01:00",
+    "last_seen": "2026-11-30T14:47:42+01:00",
     "leasing": {},
     "price": 12.0,
     "product_id": "wandhalterung-c27f396",
@@ -2456,7 +2483,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-30T14:17:43+01:00",
+    "last_seen": "2026-11-30T14:47:42+01:00",
     "leasing": {},
     "price": 9.99,
     "product_id": "wandhalterung-c27f396",
@@ -2479,7 +2506,7 @@
      "Versand unbekannt",
      "bitte prüfen: schwenkbar"
     ],
-    "last_seen": "2026-11-30T14:17:43+01:00",
+    "last_seen": "2026-11-30T14:47:42+01:00",
     "leasing": {},
     "price": 35.99,
     "product_id": "wandhalterung-c27f396",
@@ -2502,9 +2529,9 @@
  "bot_name": "MJK_Dealradar_bot",
  "cache": {
   "blogs": {
-   "dealdoktor": "2026-11-30T14:17:43+01:00",
-   "mein-deal": "2026-11-30T14:17:43+01:00",
-   "mytopdeals": "2026-11-30T14:17:43+01:00"
+   "dealdoktor": "2026-11-30T14:47:42+01:00",
+   "mein-deal": "2026-11-30T14:47:42+01:00",
+   "mytopdeals": "2026-11-30T14:47:42+01:00"
   },
   "gutscheine": [],
   "hersteller": {
@@ -2540,7 +2567,9 @@
   "amazon|https://www.mein-deal.com/cosori-caf-r903-aeu/": 99.98,
   "amazon|https://www.mydealz.de/deals/bestpreis-einhell-professional-akku-schlagbohrschrauber-tp-cd-1880-li-i-bl-solo-2882219": 73.49,
   "amazon|https://www.mydealz.de/deals/bosch-professional-12v-system-akku-schlagbohrschrauber-gsb-12v-15-ohne-akku-ladegerat-prime-2834292": 54.99,
+  "amazon|https://www.mydealz.de/deals/hasbro-doktor-bibber-elektronisches-brettspiel-in-tragebox-ab-6-jahren-1-spieler-2-spielmodi-gerausche-leuchtende-nase-12-autschis-2886068": 17.99,
   "amazon|https://www.mydealz.de/deals/hp-deskjet-4320-multifunktionsdrucker-druckenkopierenscannen-wlan-adf-inkl-6-monate-instant-ink-2880644": 45.99,
+  "amazon|https://www.mydealz.de/deals/prime-anker-nano-hub-kompakter-6-in-1-usb-c-hub-mit-85w-pd-ladefunktion-4k-at-60hz-hdmi-10gbps-usb-c5gbps-usb-a-sd-tf-kartenleser-macbook-2867801": 15.19,
   "amazon|https://www.mydealz.de/deals/prime-one-for-all-tv-wandhalterung-neigbar-wm4421-32-bis-65-zoll-vesa-100x100-bis-400x400-10-jahre-garantie-max-100-kg-schwarz-2815407": 12.0,
   "b&amp;g maschinenprofi.de|https://www.mydealz.de/deals/bosch-expert-akku-schlagbohrschrauber-exsb18v-90-2883224": 161.86,
   "baur|https://www.mydealz.de/deals/makita-dhp490rfx3-18v-akku-schlagbohrschrauber-set-2x-30-ah-akkus-ladegerat-koffer-74-tlg-zubehor-ab-17808-eur-eff-inkl-cb-und-pb-2877733": 184.0,
@@ -2581,34 +2610,36 @@
    "dealdoktor|100.00"
   ],
   "ninja-max-6-in-1-dual-zone-heissluftfrit": [
-   "amazon|99.98"
+   "amazon|99.98",
+   "amazon|15.19",
+   "amazon|17.99"
   ],
   "wandhalterung-c27f396": [
    "ebay|9.99",
    "amazon|12.00"
   ]
  },
- "letzter_lauf": "2026-11-30T14:17:43+01:00",
+ "letzter_lauf": "2026-11-30T14:47:42+01:00",
  "quellen": {
   "dealdoktor": {
    "anzahl": 0,
-   "dauer_s": 4.2,
+   "dauer_s": 4.6,
    "meldung": "10 Beiträge (1 Feed-Seite)",
    "status": "ok",
-   "zeit": "2026-11-30T14:17:43+01:00"
+   "zeit": "2026-11-30T14:47:42+01:00"
   },
   "ebay": {
    "dauer_s": 0.0,
    "meldung": "deaktiviert – keine eBay-API-Schlüssel hinterlegt",
    "status": "deaktiviert",
-   "zeit": "2026-11-30T14:17:43+01:00"
+   "zeit": "2026-11-30T14:47:42+01:00"
   },
   "hersteller": {
    "anzahl": 0,
    "dauer_s": 0.0,
    "meldung": "Tefal: 1942 Seiten, 0 passende Produkte, 0 gelesen; Cosori: 34 Seiten, 0 passende Produkte, 0 gelesen",
    "status": "ok",
-   "zeit": "2026-11-30T14:17:43+01:00"
+   "zeit": "2026-11-30T14:47:42+01:00"
   },
   "leasingmarkt": {
    "anzahl": 29,
@@ -2619,31 +2650,31 @@
   },
   "mein-deal": {
    "anzahl": 0,
-   "dauer_s": 9.1,
+   "dauer_s": 8.9,
    "meldung": "32 Beiträge (2 Feed-Seiten)",
    "status": "ok",
-   "zeit": "2026-11-30T14:17:43+01:00"
+   "zeit": "2026-11-30T14:47:42+01:00"
   },
   "mydealz": {
-   "anzahl": 8,
-   "dauer_s": 58.5,
+   "anzahl": 10,
+   "dauer_s": 56.8,
    "meldung": "17/17 Feeds gelesen",
    "status": "ok",
-   "zeit": "2026-11-30T14:17:43+01:00"
+   "zeit": "2026-11-30T14:47:42+01:00"
   },
   "mytopdeals": {
    "anzahl": 0,
-   "dauer_s": 3.5,
+   "dauer_s": 3.9,
    "meldung": "10 Beiträge (1 Feed-Seite)",
    "status": "ok",
-   "zeit": "2026-11-30T14:17:43+01:00"
+   "zeit": "2026-11-30T14:47:42+01:00"
   },
   "postfach": {
    "anzahl": 0,
-   "dauer_s": 8.6,
+   "dauer_s": 2.1,
    "meldung": "15 Mails, 0 Preisalarme mit Treffer, 0 Gutscheine; übersprungen: 6 Bestätigung, 5 Newsletter",
    "status": "ok",
-   "zeit": "2026-11-30T14:17:43+01:00"
+   "zeit": "2026-11-30T14:47:42+01:00"
   },
   "schnaeppchenfuchs": {
    "meldung": "in config.yaml ausgeschaltet",
@@ -2651,10 +2682,10 @@
   },
   "shop": {
    "anzahl": 5,
-   "dauer_s": 21.8,
+   "dauer_s": 21.7,
    "meldung": "5/5 Shop-Seiten gelesen",
    "status": "ok",
-   "zeit": "2026-11-30T14:17:43+01:00"
+   "zeit": "2026-11-30T14:47:42+01:00"
   },
   "sparneuwagen": {
    "anzahl": 0,
@@ -2705,7 +2736,7 @@
     "hitze": null,
     "kategorie": "airfryer",
     "kategorie_name": "Airfryer",
-    "last_seen": "2026-11-30T14:17:43+01:00",
+    "last_seen": "2026-11-30T14:47:42+01:00",
     "leasing": {},
     "price": 59.99,
     "product_id": "knaller:airfryer",
@@ -2732,7 +2763,7 @@
     "hitze": null,
     "kategorie": "wasserkocher",
     "kategorie_name": "Wasserkocher",
-    "last_seen": "2026-11-30T14:17:43+01:00",
+    "last_seen": "2026-11-30T14:47:42+01:00",
     "leasing": {},
     "price": 24.99,
     "product_id": "knaller:wasserkocher",
@@ -2761,7 +2792,7 @@
     "hitze": null,
     "kategorie": "schlagbohrset",
     "kategorie_name": "Akku-Schlagbohrschrauber-Set",
-    "last_seen": "2026-11-30T14:17:43+01:00",
+    "last_seen": "2026-11-30T14:47:42+01:00",
     "leasing": {},
     "price": 122.5,
     "product_id": "knaller:schlagbohrset",
@@ -2820,7 +2851,7 @@
     "hitze": null,
     "kategorie": "monitor",
     "kategorie_name": "Computer-Monitor",
-    "last_seen": "2026-11-30T14:17:43+01:00",
+    "last_seen": "2026-11-30T14:47:42+01:00",
     "leasing": {},
     "price": 154.99,
     "product_id": "knaller:monitor",
@@ -2906,7 +2937,7 @@
     "hitze": null,
     "kategorie": "airfryer",
     "kategorie_name": "Airfryer",
-    "last_seen": "2026-11-30T14:17:43+01:00",
+    "last_seen": "2026-11-30T14:47:42+01:00",
     "leasing": {},
     "price": 33.0,
     "product_id": "knaller:airfryer",
@@ -3158,20 +3189,23 @@
   "ninja-max-6-in-1-dual-zone-heissluftfrit": {
    "abzuege": [],
    "ean": "",
-   "first_seen": "2026-11-28T00:17:40+01:00",
-   "hints": [],
-   "last_seen": "2026-11-28T00:17:40+01:00",
+   "first_seen": "2026-11-30T14:47:42+01:00",
+   "hints": [
+    "evtl. nur mit Prime",
+    "Versand unbekannt"
+   ],
+   "last_seen": "2026-11-30T14:47:42+01:00",
    "leasing": {},
-   "price": 99.98,
+   "price": 15.19,
    "product_id": "ninja-max-6-in-1-dual-zone-heissluftfrit",
-   "shipping": 0.0,
+   "shipping": null,
    "shop": "Amazon",
-   "source": "mein-deal",
+   "source": "mydealz",
    "status": "ok",
    "status_reason": "",
-   "title": "🍟 Cosori CAF-R903 6-in-1 Dual Zone Air Fryer XXL 8,5L für 99,98€ (statt 160€)",
-   "url": "https://www.mein-deal.com/cosori-caf-r903-aeu/",
-   "vergleichspreis": 99.98,
+   "title": "107° - [Prime] Anker Nano Hub Kompakter 6-in-1 USB-C Hub mit 85W PD-Ladefunktion 4K@60Hz HDMI 10Gbps USB-C,5Gbps USB-A, SD-/TF-Kartenleser MacBook",
+   "url": "https://www.mydealz.de/deals/prime-anker-nano-hub-kompakter-6-in-1-usb-c-hub-mit-85w-pd-ladefunktion-4k-at-60hz-hdmi-10gbps-usb-c5gbps-usb-a-sd-tf-kartenleser-macbook-2867801",
+   "vergleichspreis": 15.19,
    "vertrauen": [],
    "weitere_quellen": []
   },
