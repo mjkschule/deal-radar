@@ -1,10 +1,10 @@
 # 📡 Deal-Radar
 
 > **⏹ Abgeschaltet am 30.11.2026.** Alle GitHub-Workflows sind deaktiviert, der Telegram-Bot (Cloudflare Worker)
-> hat keine Zeitpläne mehr und ist nicht mehr erreichbar. Daten, Preisverlauf und `products.yaml` bleiben erhalten
+> hat keine Zeitpläne mehr und ist nicht mehr erreichbar. Die Startseite (GitHub Pages) ist offline. Daten, Preisverlauf und `products.yaml` bleiben erhalten
 > (Stand: Tag `vor-abschaltung`). **Wieder einschalten:** in `worker/wrangler.toml` `workers_dev = true` und die alten
 > `crons` eintragen, `cd worker && npx wrangler deploy`, dann `gh workflow enable radar.yml` (und ggf. die anderen
-> Workflows) und `curl https://deal-radar-bot.deal-radar-bot.workers.dev/setup`.
+> Workflows) und `curl https://deal-radar-bot.deal-radar-bot.workers.dev/setup`. Startseite: Settings → Pages → Source „GitHub Actions“.
 
 Sucht automatisch nach guten Angeboten für deine Produkte – normal **alle 2 Stunden**, von **Black Friday
 bis Cyber Monday (27.–30.11.2026) alle 30 Minuten**, danach im **Wunschlisten-Modus einmal täglich** –,
