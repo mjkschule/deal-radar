@@ -4,13 +4,14 @@
 name = "deal-radar-bot"
 main = "src/index.js"
 compatibility_date = "2026-11-01"
-workers_dev = true
+# Abgeschaltet am 30.11.2026 (Tag vor-abschaltung). Wieder an: true setzen und die alten crons eintragen.
+workers_dev = false
 
 # "17,47 * * * *": Takt alle 30 Min.; ob ein Suchlauf fällig ist, steht in config.yaml -> zeitplan
 #                  (normal alle 2 Std., Black Friday bis Cyber Monday alle 30 Min., danach täglich)
 # "0 * * * *":     jede volle Stunde Ruhezeit-Meldungen nachliefern / Tagesübersicht (19 Uhr)
 [triggers]
-crons = ["17,47 * * * *", "0 * * * *"]
+crons = []   # vorher: ["17,47 * * * *", "0 * * * *"]
 
 # Kleiner Speicher des Bots: Link-Vorschauen, bereits verschickte Meldungen
 # (kostenlos; angelegt mit: npx wrangler kv namespace create deal-radar-bot)
