@@ -60,6 +60,10 @@
    "abgelaufen": false,
    "geprueft": "2026-11-27T07:47:41+01:00"
   },
+  "https://www.mydealz.de/deals/hasbro-doktor-bibber-elektronisches-brettspiel-in-tragebox-ab-6-jahren-1-spieler-2-spielmodi-gerausche-leuchtende-nase-12-autschis-2886068": {
+   "abgelaufen": false,
+   "geprueft": "2026-11-30T13:17:39+01:00"
+  },
   "https://www.mydealz.de/deals/hillmiles-milecity-1-city-e-bike-26-250w-motor-36v-13ah-468wh-akku-bis-120km-reichweite-7-gang-2884198": {
    "abgelaufen": false,
    "geprueft": "2026-11-27T22:47:41+01:00"
@@ -292,7 +296,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-30T12:47:41+01:00",
+    "last_seen": "2026-11-30T13:17:39+01:00",
     "leasing": {},
     "price": 159.9,
     "product_id": "basic-puffer-coat-feather-gray",
@@ -316,7 +320,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-30T12:47:41+01:00",
+    "last_seen": "2026-11-30T13:17:39+01:00",
     "leasing": {},
     "price": 159.9,
     "product_id": "basic-puffer-coat-light-bottle",
@@ -906,7 +910,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-30T12:47:41+01:00",
+    "last_seen": "2026-11-30T13:17:39+01:00",
     "leasing": {},
     "price": 184.9,
     "product_id": "epson-et-2922",
@@ -929,7 +933,7 @@
      "evtl. nur per App",
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-30T12:47:41+01:00",
+    "last_seen": "2026-11-30T13:17:39+01:00",
     "leasing": {},
     "price": 174.99,
     "product_id": "epson-et-2922",
@@ -951,7 +955,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-30T12:47:41+01:00",
+    "last_seen": "2026-11-30T13:17:39+01:00",
     "leasing": {},
     "price": 199.9,
     "product_id": "epson-et-2922",
@@ -977,7 +981,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-30T12:47:41+01:00",
+    "last_seen": "2026-11-30T13:17:39+01:00",
     "leasing": {},
     "price": 78.55,
     "product_id": "lenovo-l24-4e",
@@ -1027,7 +1031,7 @@
      "nur für Neukunden",
      "Preis evtl. inkl. Cashback/Payback"
     ],
-    "last_seen": "2026-11-30T12:47:41+01:00",
+    "last_seen": "2026-11-30T13:17:39+01:00",
     "leasing": {},
     "price": 184.0,
     "product_id": "makita-dhp490rfx3",
@@ -1099,7 +1103,7 @@
      "Marketplace-Händler",
      "bitte prüfen: VESA"
     ],
-    "last_seen": "2026-11-30T12:47:41+01:00",
+    "last_seen": "2026-11-30T13:17:39+01:00",
     "leasing": {},
     "price": 85.89,
     "product_id": "monitor-24-allgemein",
@@ -1294,6 +1298,28 @@
     "vertrauen": [],
     "weitere_quellen": []
    },
+   "amazon|https://www.mydealz.de/deals/hasbro-doktor-bibber-elektronisches-brettspiel-in-tragebox-ab-6-jahren-1-spieler-2-spielmodi-gerausche-leuchtende-nase-12-autschis-2886068": {
+    "abzuege": [],
+    "ean": "",
+    "first_seen": "2026-11-30T13:17:39+01:00",
+    "hints": [
+     "evtl. nur mit Prime"
+    ],
+    "last_seen": "2026-11-30T13:17:39+01:00",
+    "leasing": {},
+    "price": 17.99,
+    "product_id": "ninja-max-6-in-1-dual-zone-heissluftfrit",
+    "shipping": 0.0,
+    "shop": "Amazon",
+    "source": "mydealz",
+    "status": "verdaechtig",
+    "status_reason": "unter 40 % des Medians (58,98 €)",
+    "title": "Hasbro Doktor Bibber elektronisches Brettspiel in Tragebox (ab 6 Jahren, 1+ Spieler, 2 Spielmodi, Geräusche & leuchtende Nase, 12 Autschis)",
+    "url": "https://www.mydealz.de/deals/hasbro-doktor-bibber-elektronisches-brettspiel-in-tragebox-ab-6-jahren-1-spieler-2-spielmodi-gerausche-leuchtende-nase-12-autschis-2886068",
+    "vergleichspreis": 17.99,
+    "vertrauen": [],
+    "weitere_quellen": []
+   },
    "amazon|https://www.mydealz.de/deals/roxon-grillbesteck-bbq-tool-6-in-1-fur-reisen-wohnmobil-camping-2883250": {
     "abzuege": [],
     "ean": "",
@@ -1369,7 +1395,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-30T12:47:41+01:00",
+    "last_seen": "2026-11-30T13:17:39+01:00",
     "leasing": {},
     "price": 139.99,
     "product_id": "ninja-max-6-in-1-dual-zone-heissluftfrit",
@@ -2383,7 +2409,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-30T12:47:41+01:00",
+    "last_seen": "2026-11-30T13:17:39+01:00",
     "leasing": {},
     "price": 44.95,
     "product_id": "wandhalterung-c27f396",
@@ -2408,7 +2434,7 @@
      "Versand unbekannt",
      "bitte prüfen: schwenkbar"
     ],
-    "last_seen": "2026-11-30T12:47:41+01:00",
+    "last_seen": "2026-11-30T13:17:39+01:00",
     "leasing": {},
     "price": 12.0,
     "product_id": "wandhalterung-c27f396",
@@ -2430,7 +2456,7 @@
     "hints": [
      "Versand unbekannt"
     ],
-    "last_seen": "2026-11-30T12:47:41+01:00",
+    "last_seen": "2026-11-30T13:17:39+01:00",
     "leasing": {},
     "price": 9.99,
     "product_id": "wandhalterung-c27f396",
@@ -2453,7 +2479,7 @@
      "Versand unbekannt",
      "bitte prüfen: schwenkbar"
     ],
-    "last_seen": "2026-11-30T12:47:41+01:00",
+    "last_seen": "2026-11-30T13:17:39+01:00",
     "leasing": {},
     "price": 35.99,
     "product_id": "wandhalterung-c27f396",
@@ -2476,9 +2502,9 @@
  "bot_name": "MJK_Dealradar_bot",
  "cache": {
   "blogs": {
-   "dealdoktor": "2026-11-30T12:47:41+01:00",
-   "mein-deal": "2026-11-30T12:47:41+01:00",
-   "mytopdeals": "2026-11-30T12:47:41+01:00"
+   "dealdoktor": "2026-11-30T13:17:39+01:00",
+   "mein-deal": "2026-11-30T13:17:39+01:00",
+   "mytopdeals": "2026-11-30T13:17:39+01:00"
   },
   "gutscheine": [],
   "hersteller": {
@@ -2562,27 +2588,27 @@
    "amazon|12.00"
   ]
  },
- "letzter_lauf": "2026-11-30T12:47:41+01:00",
+ "letzter_lauf": "2026-11-30T13:17:39+01:00",
  "quellen": {
   "dealdoktor": {
    "anzahl": 0,
-   "dauer_s": 5.3,
+   "dauer_s": 4.7,
    "meldung": "10 Beiträge (1 Feed-Seite)",
    "status": "ok",
-   "zeit": "2026-11-30T12:47:41+01:00"
+   "zeit": "2026-11-30T13:17:39+01:00"
   },
   "ebay": {
    "dauer_s": 0.0,
    "meldung": "deaktiviert – keine eBay-API-Schlüssel hinterlegt",
    "status": "deaktiviert",
-   "zeit": "2026-11-30T12:47:41+01:00"
+   "zeit": "2026-11-30T13:17:39+01:00"
   },
   "hersteller": {
    "anzahl": 0,
    "dauer_s": 0.0,
    "meldung": "Tefal: 1942 Seiten, 0 passende Produkte, 0 gelesen; Cosori: 34 Seiten, 0 passende Produkte, 0 gelesen",
    "status": "ok",
-   "zeit": "2026-11-30T12:47:41+01:00"
+   "zeit": "2026-11-30T13:17:39+01:00"
   },
   "leasingmarkt": {
    "anzahl": 29,
@@ -2593,31 +2619,31 @@
   },
   "mein-deal": {
    "anzahl": 0,
-   "dauer_s": 8.8,
+   "dauer_s": 8.7,
    "meldung": "32 Beiträge (2 Feed-Seiten)",
    "status": "ok",
-   "zeit": "2026-11-30T12:47:41+01:00"
+   "zeit": "2026-11-30T13:17:39+01:00"
   },
   "mydealz": {
-   "anzahl": 8,
-   "dauer_s": 58.5,
+   "anzahl": 9,
+   "dauer_s": 57.0,
    "meldung": "17/17 Feeds gelesen",
    "status": "ok",
-   "zeit": "2026-11-30T12:47:41+01:00"
+   "zeit": "2026-11-30T13:17:39+01:00"
   },
   "mytopdeals": {
    "anzahl": 0,
-   "dauer_s": 3.7,
+   "dauer_s": 3.5,
    "meldung": "10 Beiträge (1 Feed-Seite)",
    "status": "ok",
-   "zeit": "2026-11-30T12:47:41+01:00"
+   "zeit": "2026-11-30T13:17:39+01:00"
   },
   "postfach": {
    "anzahl": 0,
-   "dauer_s": 1.7,
+   "dauer_s": 14.9,
    "meldung": "15 Mails, 0 Preisalarme mit Treffer, 0 Gutscheine; übersprungen: 6 Bestätigung, 5 Newsletter",
    "status": "ok",
-   "zeit": "2026-11-30T12:47:41+01:00"
+   "zeit": "2026-11-30T13:17:39+01:00"
   },
   "schnaeppchenfuchs": {
    "meldung": "in config.yaml ausgeschaltet",
@@ -2625,17 +2651,17 @@
   },
   "shop": {
    "anzahl": 5,
-   "dauer_s": 22.8,
+   "dauer_s": 22.6,
    "meldung": "5/5 Shop-Seiten gelesen",
    "status": "ok",
-   "zeit": "2026-11-30T12:47:41+01:00"
+   "zeit": "2026-11-30T13:17:39+01:00"
   },
   "sparneuwagen": {
    "anzahl": 0,
-   "dauer_s": 4.2,
-   "meldung": "nur alle 110 Min. abgefragt – Stand 11:17 Uhr",
+   "dauer_s": 4.6,
+   "meldung": "25 Artikel im Feed",
    "status": "ok",
-   "zeit": "2026-11-30T11:17:39+01:00"
+   "zeit": "2026-11-30T13:17:39+01:00"
   }
  },
  "quellen_fehler": {},
@@ -2679,7 +2705,7 @@
     "hitze": null,
     "kategorie": "airfryer",
     "kategorie_name": "Airfryer",
-    "last_seen": "2026-11-30T12:47:41+01:00",
+    "last_seen": "2026-11-30T13:17:39+01:00",
     "leasing": {},
     "price": 59.99,
     "product_id": "knaller:airfryer",
@@ -2706,7 +2732,7 @@
     "hitze": null,
     "kategorie": "wasserkocher",
     "kategorie_name": "Wasserkocher",
-    "last_seen": "2026-11-30T12:47:41+01:00",
+    "last_seen": "2026-11-30T13:17:39+01:00",
     "leasing": {},
     "price": 24.99,
     "product_id": "knaller:wasserkocher",
@@ -2735,7 +2761,7 @@
     "hitze": null,
     "kategorie": "schlagbohrset",
     "kategorie_name": "Akku-Schlagbohrschrauber-Set",
-    "last_seen": "2026-11-30T12:47:41+01:00",
+    "last_seen": "2026-11-30T13:17:39+01:00",
     "leasing": {},
     "price": 122.5,
     "product_id": "knaller:schlagbohrset",
@@ -2794,7 +2820,7 @@
     "hitze": null,
     "kategorie": "monitor",
     "kategorie_name": "Computer-Monitor",
-    "last_seen": "2026-11-30T12:47:41+01:00",
+    "last_seen": "2026-11-30T13:17:39+01:00",
     "leasing": {},
     "price": 154.99,
     "product_id": "knaller:monitor",
@@ -2880,7 +2906,7 @@
     "hitze": null,
     "kategorie": "airfryer",
     "kategorie_name": "Airfryer",
-    "last_seen": "2026-11-30T12:47:41+01:00",
+    "last_seen": "2026-11-30T13:17:39+01:00",
     "leasing": {},
     "price": 33.0,
     "product_id": "knaller:airfryer",
